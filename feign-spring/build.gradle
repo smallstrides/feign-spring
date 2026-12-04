@@ -1,0 +1,21 @@
+plugins {
+    id 'java-library'
+}
+
+description = 'Lightweight OpenFeign integration for Spring, with isolated client configuration.'
+
+dependencies {
+    api platform("org.springframework:spring-framework-bom:${springFrameworkVersion}")
+    api 'org.springframework:spring-context'
+    api 'org.springframework:spring-web'
+    api "io.github.openfeign:feign-core:${feignVersion}"
+
+    implementation platform("com.fasterxml.jackson:jackson-bom:${jacksonVersion}")
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+
+    // Required by Spring's nullability metadata during strict Javadoc generation.
+    compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+    testImplementation "org.assertj:assertj-core:${assertjVersion}"
+}
+
+apply from: rootProject.file('gradle/publishing.gradle')

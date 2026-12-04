@@ -1,0 +1,68 @@
+Feign Spring
+Copyright 2026 the feign-spring contributors.
+Maintained by Small Strides (https://www.smallstrides.cn).
+
+This product includes adapted source carrying the following notices.
+The original file headers and author credits are retained.
+
+Spring Framework (reference source)
+Copyright (c) 2002-2026 Broadcom Inc.
+
+This product is licensed to you under the Apache License, Version 2.0
+(the "License"). You may not use this product except in compliance with
+the License.
+
+This product may include a number of subcomponents with separate
+copyright notices and license terms. Your use of the source code for
+these subcomponents is subject to the terms and conditions of the
+subcomponent's license, as noted in the license.txt file.
+
+Spring Cloud OpenFeign: FeignBuilderCustomizer
+Copyright 2013-2022 the original author or authors.
+Author: Matt King.
+
+In the retained Spring notice above, license.txt corresponds to LICENSE
+in this distribution.
+
+See LICENSE for the license terms. Source attribution follows.
+
+Source attribution
+------------------
+
+Historical Spring reference:
+https://github.com/luohongtu/spring-framework
+Upstream project: https://github.com/spring-projects/spring-framework
+
+The spring-openfeign and springboot-demo modules were local, uncommitted
+additions when captured on 2026-11-18. The reference checkout HEAD was
+bed32215fa1c9d739390459b1f3c6af287baf3c7; that commit does not contain those
+additions. No claim is made that the additions shipped in an official
+Spring release. The source repository retains original paths and SHA-256
+fingerprints in docs/reference-snapshot.json; that archival file is not
+required at runtime and is not bundled into library JARs.
+
+Adapted classes include SpringMvcContract, HttpMessageConverterCodec,
+EnableFeignClients, FeignClient, the registrar, the factory bean,
+NamedContextFactory, and associated tests. Current packages begin with
+cn.smallstrides.feign.spring. Adaptations include Java 8 compatibility,
+Spring 5.3 converters, module/package changes, builder customization, and
+client lifecycle initialization. Original file headers and author credits
+are retained. This does not imply official Spring authorship or endorsement.
+
+FeignBuilderCustomizer lineage:
+https://github.com/spring-cloud/spring-cloud-openfeign/blob/main/spring-cloud-openfeign-core/src/main/java/org/springframework/cloud/openfeign/FeignBuilderCustomizer.java
+The prototype did not capture an import revision. The adaptation changes
+its package and integrates builder customization without adding a Spring
+Cloud runtime dependency. The Matt King author credit is retained above
+and in the source header.
+
+Alibaba Cloud reference examples:
+https://help.aliyun.com/zh/sdk/product-overview/v3-request-structure-and-signature
+Legacy RPC and ACS3 example signers are test/reference material, not the
+application entry points. A documentation link alone does not establish
+redistribution terms for copied examples; source origins must be verified.
+
+Documentation references include OpenFeign and Resilience4j contributor
+guidance. Documentation describes this project's own behavior and scope.
+Dependencies retain their own licenses and are not shaded into library
+JARs; the Boot demo bundles dependencies with their original metadata.

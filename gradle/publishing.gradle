@@ -1,0 +1,50 @@
+apply plugin: 'maven-publish'
+
+java {
+    withSourcesJar()
+    withJavadocJar()
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            from components.java
+            pom {
+                name = project.name
+                description = project.description
+                url = 'https://github.com/smallstrides/feign-spring'
+                licenses {
+                    license {
+                        name = 'Apache License, Version 2.0'
+                        url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'
+                        distribution = 'repo'
+                    }
+                }
+                developers {
+                    developer {
+                        id = 'smallstrides'
+                        email = 'smallstrides@163.com'
+                        name = 'smallstrides'
+                        url = 'https://github.com/smallstrides'
+                    }
+                }
+                scm {
+                    connection = 'scm:git:https://github.com/smallstrides/feign-spring.git'
+                    developerConnection = 'scm:git:ssh://git@github.com/smallstrides/feign-spring.git'
+                    url = 'https://github.com/smallstrides/feign-spring'
+                }
+                issueManagement {
+                    system = 'GitHub Issues'
+                    url = 'https://github.com/smallstrides/feign-spring/issues'
+                }
+            }
+        }
+    }
+    // Verification artifacts stay in the root build directory and are never uploaded.
+    repositories {
+        maven {
+            name = 'smoke'
+            url = rootProject.layout.buildDirectory.dir('consumer-verification/repository').get().asFile.toURI()
+        }
+    }
+}

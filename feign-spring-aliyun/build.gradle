@@ -1,0 +1,18 @@
+plugins {
+    id 'java-library'
+}
+
+description = 'Runnable Feign Spring AliYun'
+
+dependencies {
+    api project(':feign-spring')
+    api("io.github.openfeign:feign-slf4j:${feignVersion}") {
+        exclude group: 'org.slf4j', module: 'slf4j-api'
+    }
+    // Keep compatibility with Spring Boot 2.7; applications may select a newer SLF4J API.
+    api 'org.slf4j:slf4j-api:1.7.36'
+    implementation "com.fasterxml.jackson.core:jackson-annotations:${jacksonVersion}"
+    testImplementation 'ch.qos.logback:logback-classic:1.2.12'
+}
+
+apply from: rootProject.file('gradle/publishing.gradle')

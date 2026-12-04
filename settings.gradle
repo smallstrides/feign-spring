@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'feign-spring-parent'
+
+include 'feign-spring'
+include 'feign-spring-aliyun'
+include 'feign-spring-demo'
+include 'feign-spring-aliyun-demo'

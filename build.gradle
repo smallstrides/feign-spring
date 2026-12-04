@@ -1,0 +1,107 @@
+plugins {
+    id 'java-library'
+}
+
+description = 'Lightweight OpenFeign integration for Spring'
+
+allprojects {
+    group = 'cn.smallstrides'
+    version = providers.gradleProperty('revision').get()
+}
+
+// The root project only aggregates modules; it has no library artifact.
+tasks.named('jar') { enabled = false }
+
+subprojects { subproject ->
+    apply plugin: 'java-library'
+
+    repositories {
+        mavenCentral()
+    }
+
+    java {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    dependencies {
+        testImplementation "junit:junit:${junitVersion}"
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.compilerArgs.add('-parameters')
+        if (JavaVersion.current().isJava9Compatible()) {
+            options.release.set(8)
+        }
+    }
+
+    tasks.withType(Javadoc).configureEach {
+        options.encoding = 'UTF-8'
+        options.charSet = 'UTF-8'
+        options.addBooleanOption('Xdoclint:all', true)
+        options.addBooleanOption(
+                JavaVersion.current().isJava9Compatible() ? 'Werror' : 'Xwerror', true)
+    }
+
+    tasks.withType(Test).configureEach {
+        useJUnit()
+    }
+
+    if (subproject.name in ['feign-spring', 'feign-spring-aliyun']) {
+        apply plugin: 'jacoco'
+        jacoco { toolVersion = '0.8.13' }
+        tasks.named('jacocoTestReport') {
+            dependsOn tasks.named('test')
+            reports {
+                xml.required = true
+                html.required = true
+            }
+        }
+    }
+
+    def noticeFiles = copySpec {
+        from(rootProject.projectDir) {
+            include 'LICENSE', 'NOTICE'
+        }
+        into 'META-INF'
+    }
+    tasks.named('processResources') {
+        with noticeFiles
+    }
+    tasks.withType(Jar).configureEach {
+        if (name == 'sourcesJar' || name == 'javadocJar') {
+            with noticeFiles
+        }
+    }
+
+    if (JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
+        def formatter = configurations.create('googleJavaFormat') {
+            canBeConsumed = false
+        }
+        dependencies.add(formatter.name, 'com.google.googlejavaformat:google-java-format:1.28.0')
+
+        // Formatting remains available as an explicit task; builds do not enforce code style.
+        tasks.register('formatJava', JavaExec) {
+            group = 'formatting'
+            description = 'Format Java sources'
+            classpath = formatter
+            mainClass = 'com.google.googlejavaformat.java.Main'
+            ['api', 'code', 'file', 'parser', 'tree', 'util'].each {
+                jvmArgs "--add-exports=jdk.compiler/com.sun.tools.javac.${it}=ALL-UNNAMED"
+            }
+            def sources = subproject.fileTree(subproject.file('src')) { include '**/*.java' }
+            onlyIf { !sources.isEmpty() }
+            args ['--replace'] + sources.files.sort().collect { it.absolutePath }
+        }
+    }
+}
+
+// Coverage is reported explicitly; style checks and arbitrary percentage gates are not enabled.
+tasks.register('coverageReport') {
+    group = 'verification'
+    description = 'Generate JaCoCo XML and HTML reports for both libraries'
+    dependsOn ':feign-spring:jacocoTestReport', ':feign-spring-aliyun:jacocoTestReport'
+}
+
+apply from: rootProject.file('gradle/consumer-verification.gradle')

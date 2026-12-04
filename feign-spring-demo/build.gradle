@@ -1,0 +1,15 @@
+plugins {
+    id 'java-library'
+}
+
+description = 'Runnable Feign Spring demonstration'
+
+// This demo owns its Boot dependency version independently of other demos.
+def springBootVersion = '2.7.18'
+
+dependencies {
+    implementation project(':feign-spring')
+    implementation platform("org.springframework.boot:spring-boot-dependencies:${springBootVersion}")
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    testImplementation "org.assertj:assertj-core:${assertjVersion}"
+}

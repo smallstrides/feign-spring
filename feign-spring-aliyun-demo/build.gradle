@@ -1,0 +1,23 @@
+plugins {
+    id 'org.springframework.boot' version '2.7.18'
+}
+
+description = 'Aliyun Feign client demonstration'
+
+dependencies {
+    implementation project(':feign-spring-aliyun')
+    // Keep the dependency BOM aligned with this module's Boot plugin version.
+    implementation platform(org.springframework.boot.gradle.plugin.SpringBootPlugin.BOM_COORDINATES)
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+}
+
+springBoot {
+    mainClass = 'cn.smallstrides.feign.aliyun.demo.AliYunDemoApplication'
+}
+
+tasks.register('verifyDescribeRegions', JavaExec) {
+    group = 'verification'
+    description = 'Call the real Aliyun DescribeRegions API using environment credentials'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'cn.smallstrides.feign.aliyun.demo.DescribeRegionsDemo'
+}

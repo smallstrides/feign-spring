@@ -1,0 +1,126 @@
+import org.gradle.api.publish.maven.tasks.PublishToMavenRepository
+
+// Use a separate build so verification consumes Maven publications, not project dependencies.
+def consumerDirectory = layout.buildDirectory.dir('consumer-verification')
+def consumerRepository = consumerDirectory.map { it.dir('repository') }
+
+def prepareConsumer = tasks.register('prepareConsumerVerification') {
+    description = 'Prepare an isolated Maven consumer with a synthetic transport'
+    doLast {
+        def directory = consumerDirectory.get().asFile
+        delete directory
+        directory.mkdirs()
+        new File(directory, 'settings.gradle').text = "rootProject.name = 'isolated-feign-consumer'\n"
+        new File(directory, 'build.gradle').setText('''plugins { id 'java' }
+repositories {
+    maven { url = uri(property('smokeRepository')); content { includeGroup 'cn.smallstrides' } }
+    mavenCentral { content { excludeGroup 'cn.smallstrides' } }
+}
+dependencies {
+    implementation "cn.smallstrides:feign-spring-aliyun:${property('smokeVersion')}"
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.register('runSmoke', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'ConsumerSmoke'
+}
+''', 'UTF-8')
+        def javaFile = new File(directory, 'src/main/java/ConsumerSmoke.java')
+        javaFile.parentFile.mkdirs()
+        javaFile.setText('''import cn.smallstrides.feign.spring.EnableFeignClients;
+import cn.smallstrides.feign.spring.aliyun.AliYunProperties;
+import cn.smallstrides.feign.spring.aliyun.AliYunSlf4jLogger;
+import cn.smallstrides.feign.spring.aliyun.ecs.describeregions.DescribeRegionsApi;
+import cn.smallstrides.feign.spring.aliyun.ecs.describeregions.response.DescribeRegionsResponse;
+import feign.Client;
+import feign.Logger;
+import feign.Response;
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.core.env.MapPropertySource;
+
+public class ConsumerSmoke {
+  public static void main(String[] args) {
+    // This assignment also verifies that exported logger superclasses are on the compile classpath.
+    Logger logger = new AliYunSlf4jLogger();
+    if (logger == null) { throw new AssertionError("Logger construction failed"); }
+    try (AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext()) {
+      context.getEnvironment().getPropertySources().addFirst(
+          new MapPropertySource("smoke", Collections.singletonMap("aliyun.enable", "true")));
+      context.register(ConfigurationUnderTest.class);
+      context.refresh();
+      DescribeRegionsResponse result = context.getBean(DescribeRegionsApi.class).describeRegions();
+      if (!"consumer-smoke".equals(result.getRequestId())) {
+        throw new AssertionError("Published client did not decode the expected response");
+      }
+    }
+    System.out.println("Published-library consumer smoke test passed.");
+  }
+
+  @Configuration
+  @EnableFeignClients(clients = DescribeRegionsApi.class)
+  public static class ConfigurationUnderTest {
+    @Bean
+    public AliYunProperties credentials() {
+      return new AliYunProperties() {
+        public String configNo() { return "smoke"; }
+        public String accessKeyId() { return "synthetic-id"; }
+        public String accessKeySecret() { return "synthetic-secret"; }
+        public String securityToken() { return null; }
+      };
+    }
+    @Bean
+    public Client transport() {
+      return (request, options) -> {
+        if (!request.headers().containsKey("Authorization")) {
+          throw new AssertionError("Published client did not apply signing");
+        }
+        return Response.builder().request(request).status(200).reason("OK")
+            .headers(Collections.singletonMap("Content-Type", Collections.singletonList("application/json")))
+            .body("{\\"RequestId\\":\\"consumer-smoke\\",\\"Regions\\":{\\"Region\\":[]}}", StandardCharsets.UTF_8).build();
+      };
+    }
+  }
+}
+''', 'UTF-8')
+    }
+}
+
+// Clear and prepare the temporary repository before either library is published to it.
+subprojects {
+    plugins.withId('maven-publish') {
+        tasks.withType(PublishToMavenRepository).configureEach {
+            if (name == 'publishMavenJavaPublicationToSmokeRepository') {
+                dependsOn prepareConsumer
+            }
+        }
+    }
+}
+
+def cleanConsumer = tasks.register('cleanConsumerVerification', Delete) {
+    description = 'Remove the temporary consumer and verification repository'
+    delete consumerDirectory
+}
+
+tasks.register('verifyConsumer', GradleBuild) {
+    group = 'verification'
+    description = 'Verify the published libraries from an isolated plain Spring consumer'
+    dependsOn ':feign-spring:publishMavenJavaPublicationToSmokeRepository',
+            ':feign-spring-aliyun:publishMavenJavaPublicationToSmokeRepository'
+    dir = consumerDirectory.get().asFile
+    tasks = ['runSmoke']
+    startParameter.projectProperties = [
+            smokeRepository: consumerRepository.get().asFile.absolutePath,
+            smokeVersion: project.version.toString()
+    ]
+    startParameter.offline = gradle.startParameter.offline
+    startParameter.initScripts = gradle.startParameter.initScripts
+    finalizedBy cleanConsumer
+}

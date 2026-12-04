@@ -1,0 +1,23 @@
+# Gradle caches and build output
+.gradle/
+**/build/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.local.properties
+*.local.yml
+*.local.yaml
