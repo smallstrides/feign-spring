@@ -1,0 +1,562 @@
+[
+  {
+    "method": "POST",
+    "path": "/api/openapi/enterprise/account/import",
+    "class": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "java_method": "importEnterpriseAccounts",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/account/AccountApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/enterprise/account/list",
+    "class": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "java_method": "enterpriseAccounts",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/account/AccountApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/personal/account/detail",
+    "class": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "java_method": "importPersonalAccounts",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/account/AccountApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/personal/account",
+    "class": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "java_method": "deletePersonalAccounts",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/account/AccountApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/account-book/expense/search",
+    "class": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "java_method": "expenses",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/accountbook/AccountBookApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/account-book/deposit/search",
+    "class": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "java_method": "deposits",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/accountbook/AccountBookApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/account-book/deposit/external-voucher/update",
+    "class": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "java_method": "updateDepositVouchers",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/accountbook/AccountBookApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/cost/dim-groups/query",
+    "class": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "java_method": "dimensions",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/cost/CostApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/cost/dim-groups/detail",
+    "class": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "java_method": "dimension",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/cost/CostApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/cost/holiday",
+    "class": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "java_method": "holiday",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/cost/CostApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/cost/rule",
+    "class": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "java_method": "rules",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/cost/CostApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/credit/adjust",
+    "class": "cn.smallstrides.feign.spring.maycur.credit.CreditApi",
+    "java_method": "adjust",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/credit/CreditApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/credit/employee/detail",
+    "class": "cn.smallstrides.feign.spring.maycur.credit.CreditApi",
+    "java_method": "detail",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/credit/CreditApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/currency/exchange-rate/save",
+    "class": "cn.smallstrides.feign.spring.maycur.exchangerate.ExchangeRateApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/exchangerate/ExchangeRateApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/currency/sys-exchange-rate",
+    "class": "cn.smallstrides.feign.spring.maycur.exchangerate.ExchangeRateApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/exchangerate/ExchangeRateApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "GET",
+    "path": "/api/openapi/legalEntity/data",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "list",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/legalEntity/data/detail",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/legalEntity",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "delete",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/legalEntity/auxiliaries/save",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "saveAuxiliaries",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "addVisibility",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "deleteVisibility",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "visibility",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "GET",
+    "path": "/api/openapi/legalEntity/payment/account/default/{legalEntityBizCode}",
+    "class": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "java_method": "defaultPaymentAccounts",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/legalentity/LegalEntityApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/location/parent/level/info",
+    "class": "cn.smallstrides.feign.spring.maycur.location.LocationApi",
+    "java_method": "hierarchies",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/location/LocationApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/auth/login",
+    "class": "cn.smallstrides.feign.spring.maycur.login.MaycurLoginApi",
+    "java_method": "login",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/login/MaycurLoginApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "GET",
+    "path": "/api/openapi/org/root/department",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "root",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/org/department/search",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "search",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/org/department/search/v2",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "searchV2",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/dept/child",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "children",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/org/department/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/org/department/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "delete",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/org/department/group/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "java_method": "saveGroups",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/department/DepartmentApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/part/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "update",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/dingTalk/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "saveDingTalk",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/employee/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "resign",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/details",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "details",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/basic/information",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "list",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/basic/information/v2",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "listV2",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/basic/queryByDepartmentCode",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "byDepartment",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/dept",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "departments",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/changeDepartments/batch",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "changeDepartments",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/employee/search/user/ids",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "mapIds",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/auth/resign",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "java_method": "authorizeResignation",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/employee/EmployeeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/openapi/class/position",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/grade/GradeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/class/position/query",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/grade/GradeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/class/position/{businessCode}",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "java_method": "delete",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/grade/GradeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/openapi/position",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/position/PositionApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/position/query",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/position/PositionApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/position/{businessCode}",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "java_method": "delete",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/position/PositionApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "GET",
+    "path": "/api/openapi/role/list",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.role.RoleApi",
+    "java_method": "list",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/role/RoleApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/role/assignment",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.role.RoleApi",
+    "java_method": "assignments",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/role/RoleApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/usergroup",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "save",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/usergroup/{bizCode}",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "delete",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/usergroup/list",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/usergroup/list/v2",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "queryV2",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/usergroup/sub/list",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "subgroups",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/openapi/sub/group/user",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "members",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/sub/group/user/v2",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "membersV2",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "PUT",
+    "path": "/api/openapi/user/group/sub/assignee",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "addMembers",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/user/group/sub/assignee",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "removeMembers",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "DELETE",
+    "path": "/api/openapi/user/group/sub",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "deleteSubgroups",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/usergroup/update/default/assignee",
+    "class": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "java_method": "updateDefaultMembers",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/organization/usergroup/UserGroupApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/platform/formSubType/query",
+    "class": "cn.smallstrides.feign.spring.maycur.platform.formsubtype.PlatformFormSubTypeApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/platform/formsubtype/PlatformFormSubTypeApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/platform/auth/authorize",
+    "class": "cn.smallstrides.feign.spring.maycur.platform.login.MaycurPlatformLoginApi",
+    "java_method": "authorize",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/platform/login/MaycurPlatformLoginApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/receive/reimburse",
+    "class": "cn.smallstrides.feign.spring.maycur.reimburse.ReimburseImportApi",
+    "java_method": "importReimburse",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/reimburse/ReimburseImportApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/sign/query/completed",
+    "class": "cn.smallstrides.feign.spring.maycur.sign.SmartSignQueryApi",
+    "java_method": "queryCompleted",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/sign/SmartSignQueryApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/tax/management/batch-sync",
+    "class": "cn.smallstrides.feign.spring.maycur.tax.TaxManagementApi",
+    "java_method": "synchronize",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/tax/TaxManagementApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "POST",
+    "path": "/api/openapi/tax/management/query",
+    "class": "cn.smallstrides.feign.spring.maycur.tax.TaxManagementApi",
+    "java_method": "query",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/tax/TaxManagementApi.java",
+    "status": "code_present_not_contract_verified"
+  },
+  {
+    "method": "GET",
+    "path": "/api/openapi/platform/list",
+    "class": "cn.smallstrides.feign.spring.maycur.thirdparty.ThirdPartyPlatformApi",
+    "java_method": "listPlatforms",
+    "source": "feign-spring-maycur/src/main/java/cn/smallstrides/feign/spring/maycur/thirdparty/ThirdPartyPlatformApi.java",
+    "status": "code_present_not_contract_verified"
+  }
+]

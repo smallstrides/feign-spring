@@ -1,0 +1,1807 @@
+[
+  {
+    "page": "https://openapi-ng.maycur.com/account/accountImport.html",
+    "path": "/api/openapi/enterprise/account/import",
+    "title": "批量导入支付账户"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/account/enterpriseAccountList.html",
+    "path": "/api/openapi/enterprise/account/list",
+    "title": "批量查询企业支付账户"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/account/personAccount/batchImportAccount.html",
+    "path": "/api/openapi/personal/account/detail",
+    "title": "批量导入员工收款账号"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/account/personAccount/deleteEmployeeAccount.html",
+    "path": "/api/openapi/personal/account",
+    "title": "删除员工收款账户"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accountbook/accountBookExpenseSearch.html",
+    "path": "/api/openapi/account-book/expense/search",
+    "title": "费用台账查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accountbook/corpUnsettledVerifyItemSearch.html",
+    "path": "/api/openapi/corp-unsettled/verify/items",
+    "title": "对公未清台账核销查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accountbook/depositBookExternalVoucherUpdate.html",
+    "path": "/api/openapi/account-book/deposit/external-voucher/update",
+    "title": "保证金台账外部凭证号更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accountbook/depositBookSearch.html",
+    "path": "/api/openapi/account-book/deposit/search",
+    "title": "保证金台账查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualCoveredGenerate.html",
+    "path": "/api/openapi/expense/accrual/covered/generate",
+    "title": "预提冲销生成接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualStandingBookClose.html",
+    "path": "/api/openapi/expense/accrual/manual-close",
+    "title": "预提台账关闭接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualStandingBookOfFormGenerare.html",
+    "path": "/api/openapi/expense/accrual/generate-by-form",
+    "title": "预提台账生成接口-指定单据"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualStandingBookOfRangeGenerare.html",
+    "path": "/api/openapi/expense/accrual/generate-by-range",
+    "title": "预提台账生成接口-指定时间范围"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualStandingBookQuery.html",
+    "path": "/api/openapi/expense/accrual/standingbook/query",
+    "title": "预提台账查询接口(已弃用)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/accrual/accrualStandingBookQuery_V2.html",
+    "path": "/api/openapi/expense/accrual/standingbook/query/V2",
+    "title": "预提台账查询接口 V2"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/auth/queryUserPermissions.html",
+    "path": "/api/openapi/auth/user/permissions/query",
+    "title": "查询员工权限"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/batchAddBudgetUnitLimit.html",
+    "path": "/api/openapi/budget/unit/batch/limit",
+    "title": "批量编制预算额"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/budgetQueryV2.html",
+    "path": "/api/openapi/budget/page",
+    "title": "预算信息查询接口V2"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/budgetSubjectSave.html",
+    "path": "/api/openapi/budget/subject/import",
+    "title": "预算科目导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/getBudgetPlanDetail.html",
+    "path": "/api/openapi/budget/plan/detail",
+    "title": "获取预算方案详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/getBudgetPlanList.html",
+    "path": "/api/openapi/budget/plan/list/search",
+    "title": "获取预算方案列表"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/getBudgetSubjectDetail.html",
+    "path": "/api/openapi/budget/subject/detail",
+    "title": "获取预算科目详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/getBudgetSubjectList.html",
+    "path": "/api/openapi/budget/subject/list",
+    "title": "获取预算科目列表"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/handleBudgetLine.html",
+    "path": "/api/openapi/budget/{operationType}",
+    "title": "预算冻结 、占用、释放"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/handleInternalDocumentBudget.html",
+    "path": "/api/openapi/budget/operation",
+    "title": "内部单据预算操作"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/importBudgetPlan.html",
+    "path": "/api/openapi/budget/plan/batch/update",
+    "title": "预算方案写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/occupyBudget.html",
+    "path": "/api/openapi/budget/occupy",
+    "title": "预算占用"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/updateBudgetLineWithOutAmount.html",
+    "path": "/api/openapi/budget/budget/line",
+    "title": "更新预算行信息（不包含编制金额）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetAdjust.html",
+    "path": "/api/openapi/budget/unit",
+    "title": "预算调整接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetFormQuery.html",
+    "path": "/api/openapi/budget/distribution/application/{formCode}",
+    "title": "单据预算分布情况查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetFormQuery.html",
+    "path": "/api/openapi/budget/distribution/reimburse/{formCode}",
+    "title": "单据预算分布情况查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOccupyDetail.html",
+    "path": "/api/openapi/budget/occupy/details",
+    "title": "预算占用明细接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOperation.html",
+    "path": "/api/openapi/budget/operation/logs",
+    "title": "预算操作日志查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOrgBatchMatch.html",
+    "path": "/api/openapi/budget/org/batch/match",
+    "title": "预算组织匹配查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOrgMatch.html",
+    "path": "/api/openapi/budget/org/match",
+    "title": "预算组织匹配查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOrgSave.html",
+    "path": "/api/openapi/budget/org/save",
+    "title": "预算组织写入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetQuery.html",
+    "path": "/api/openapi/budget",
+    "title": "预算信息查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetSubjectBatchMatch.html",
+    "path": "/api/openapi/budget/subject/batch/match",
+    "title": "预算科目批量匹配查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetSubjectMatch.html",
+    "path": "/api/openapi/budget/subject/match",
+    "title": "预算科目匹配查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetUnitQuery.html",
+    "path": "/api/openapi/budget/unit/page",
+    "title": "预算编制额查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/queryBudgetPlanByBizCode.html",
+    "path": "/api/openapi/budget/plan/bizcode",
+    "title": "预算方案外码查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/queryByCondition.html",
+    "path": "/api/openapi/budget/org/queryByCondition",
+    "title": "条件查询预算组织"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v1/queryConditions.html",
+    "path": "/api/openapi/budget/org/conditions",
+    "title": "查询预算组织配置的条件"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v2/budgetOrgMatchListV2.html",
+    "path": "/api/openapi/budget/org/v2/match/list",
+    "title": "预算组织匹配查询列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v2/budgetOrgMatchV2.html",
+    "path": "/api/openapi/budget/org/v2/match",
+    "title": "预算组织匹配查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v2/budgetOrgQueryByUpdateTimeV2.html",
+    "path": "/api/openapi/budget/org/v2/match/time",
+    "title": "预算组织按时间区间匹配接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/budget/v2/budgetOrgSaveV2.html",
+    "path": "/api/openapi/budget/v2/org/save",
+    "title": "层级预算组织写入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/carmileage/carMileageDetail.html",
+    "path": "/openapi/carmileage/detail/{carMileageCode}",
+    "title": "里程保存接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/carmileage/carMileageList.html",
+    "path": "/openapi/carmileage/list",
+    "title": "里程保存接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/carmileage/carMileageSave.html",
+    "path": "/openapi/carmileage/point/save",
+    "title": "里程保存接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cascade/deleteCascadeInstance.html",
+    "path": "/api/openapi/cascade/batchDelCascadeBatchInstanceV2/{cascadeFormCode}",
+    "title": "批量删除级联实例接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cascade/getCascadeInstance.html",
+    "path": "/api/openapi/cascade/cascade-instance/getCascadeInstance",
+    "title": "批量查询级联实例接口说明"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cascade/saveCascadeInstance.html",
+    "path": "/api/openapi/cascade/batchSaveCascadeBatchInstance/{cascadeFormCode}",
+    "title": "批量导入级联实例接口(新增/修改)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/chat/AsyncChatOperate.html",
+    "path": "/api/openapi/chat/scene/group/task",
+    "title": "费控-第三方群聊状态更新"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cost/CostDimGroupDetail.html",
+    "path": "/api/openapi/cost/dim-groups/detail",
+    "title": "费控-维度分组详情查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cost/CostDimGroupQuery.html",
+    "path": "/api/openapi/cost/dim-groups/query",
+    "title": "费控-维度分组增量查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cost/CostHolidayQuery.html",
+    "path": "/api/openapi/cost/holiday",
+    "title": "费控-节假日表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/cost/ExpenseRuleQuery.html",
+    "path": "/api/openapi/cost/rule",
+    "title": "费控费用标准查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/credit/creditAdjust.html",
+    "path": "/api/openapi/credit/adjust",
+    "title": "批量修改员工信用分"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/credit/employeeCreditDetail.html",
+    "path": "/api/openapi/credit/employee/detail",
+    "title": "员工信用详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/custom/customGet.html",
+    "path": "/api/openapi/custom/get",
+    "title": "根据（台账）业务对象ID、业务对象实例编码查询业务实例"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/custom/customSave.html",
+    "path": "/api/openapi/custom/save",
+    "title": "（台账）自定义对象修改（目前不支持批量操作）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/develop-guide/api-login.html",
+    "path": "/api/openapi/auth/login",
+    "title": "接口认证"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/exchangerate/BatchUploadSystemExchangeRate.html",
+    "path": "/api/openapi/currency/exchange-rate/save",
+    "title": "批量导入系统自定义汇率"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/exchangerate/ExchangeRateFind.html",
+    "path": "/api/openapi/currency/sys-exchange-rate",
+    "title": "汇率查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense-type/expenseTypeQuery.html",
+    "path": "/api/openapi/expense/type/search",
+    "title": "费用类型查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/allocationPlanDelete.html",
+    "path": "/api/openapi/allocation/plan/list",
+    "title": "分摊计划删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/allocationPlanList.html",
+    "path": "/api/openapi/allocation/plan/list",
+    "title": "分摊计划查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/allocationPlanSave.html",
+    "path": "/api/openapi/allocation/plan/save",
+    "title": "分摊计划保存接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/allocationUpdate.html",
+    "path": "/api/openapi/receive/allocation",
+    "title": "分摊更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseBatchDelete.html",
+    "path": "/api/openapi/expense/batchDelete",
+    "title": "费用批量删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseDelete.html",
+    "path": "/api/openapi/expense/delete",
+    "title": "费用删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseImport.html",
+    "path": "/api/openapi/receive/expense",
+    "title": "报销单费用导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseTaxUpdate.html",
+    "path": "/api/openapi/expense/finance",
+    "title": "税额税率修改接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseThirdPartyQuery.html",
+    "path": "/openapi/expense/thirdParty/{preConsumeCode}",
+    "title": "第三方费用查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseTypeImport.html",
+    "path": "/api/openapi/expense/type/import",
+    "title": "费用类型导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseUpdate.html",
+    "path": "/api/openapi/receive/expense",
+    "title": "报销单费用更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/expense/expenseUpdate.html",
+    "path": "/api/openapi/receive/expense/update",
+    "title": "报销单费用更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/attachment/attachmentUpload.html",
+    "path": "/api/openapi/attachment/upload",
+    "title": "单据附件上传接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractAbandon.html",
+    "path": "/api/openapi/form/contract/{formCode}",
+    "title": "合同作废接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractAccrualDetailImport.html",
+    "path": "/api/openapi/receive/contract/accrual/details",
+    "title": "合同预提明细生成接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractAccrualDetailQuery.html",
+    "path": "/api/openapi/form/contract/accrual/details",
+    "title": "合同预提明细查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/contract",
+    "title": "合同打印文件接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractChange.html",
+    "path": "/api/openapi/receive/contract/change",
+    "title": "合同变更接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractDetail.html",
+    "path": "/api/openapi/form/contract/{formCode}",
+    "title": "合同详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractExpenseImport.html",
+    "path": "/api/openapi/receive/contract/expense",
+    "title": "合同费用明细导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractExport.html",
+    "path": "/api/openapi/form/contract/export",
+    "title": "合同标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractImport.html",
+    "path": "/api/openapi/receive/contract",
+    "title": "业务场景"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractList.html",
+    "path": "/api/openapi/form/contract",
+    "title": "合同列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractModifyresponsibleuser.html",
+    "path": "/api/openapi/receive/contract/modifyresponsibleuser",
+    "title": "合同变更责任人接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractPrintFileQuery.html",
+    "path": "/api/openapi/form/print/contract/{formCode}",
+    "title": "打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractProcessLogList.html",
+    "path": "/api/openapi/form/contract/processLog/{formCode}",
+    "title": "合同流程日志接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractV2List.html",
+    "path": "/api/openapi/form/v2/contract",
+    "title": "合同列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/formComment.html",
+    "path": "/api/openapi/form/comment",
+    "title": "新增单据评论"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/formCommentAttachmentUpload.html",
+    "path": "/api/openapi/form/comment/attachment/upload",
+    "title": "上传单据评论附件"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/formSubType/formSubTypeQuery.html",
+    "path": "/api/openapi/form/subtype/query",
+    "title": "单据小类查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/installment",
+    "title": "分期单打印文件接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentDetail.html",
+    "path": "/api/openapi/form/installment/{formCode}",
+    "title": "分期单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentExport.html",
+    "path": "/api/openapi/form/installment/export",
+    "title": "分期单标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentList.html",
+    "path": "/api/openapi/form/installment",
+    "title": "分期单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentPrintFileQuery.html",
+    "path": "/api/openapi/form/print/installment/{formCode}",
+    "title": "分期单打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentProcessLogList.html",
+    "path": "/api/openapi/form/installment/processLog/{formCode}",
+    "title": "分期单流程日志接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/employeeLoan.html",
+    "path": "/api/openapi/form/loan/getEmployeeLoan",
+    "title": "员工借款余额查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/employeeLoanDeductionDetail.html",
+    "path": "/api/openapi/form/loan/employee/detail",
+    "title": "员工借款核销统计接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/employeeLoanTotal.html",
+    "path": "/api/openapi/form/loan/employee/total",
+    "title": "员工借款金额详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanAbandon.html",
+    "path": "/api/openapi/form/loan/{formCode}",
+    "title": "借款单作废接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/loan",
+    "title": "借款批量打印文件查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanDetail.html",
+    "path": "/api/openapi/form/loan/{formCode}",
+    "title": "借款单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanExport.html",
+    "path": "/api/openapi/form/loan/export",
+    "title": "借款单查询标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanImport.html",
+    "path": "/api/openapi/receive/loan",
+    "title": "借款导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanList.html",
+    "path": "/api/openapi/form/loan",
+    "title": "借款单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanManage.html",
+    "path": "/api/openapi/form/loan/manage",
+    "title": "借款台账接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanManagerChange.html",
+    "path": "/api/openapi/form/loan/manager/change",
+    "title": "员工借款转交接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanPrintFileQuery.html",
+    "path": "/api/openapi/form/print/loan/{formCode}",
+    "title": "借款打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanProcessLogList.html",
+    "path": "/api/openapi/form/loan/processLog/{formCode}",
+    "title": "借款单流程日志查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanRepaymentDateChange.html",
+    "path": "/api/openapi/form/loan/repayment/date/change",
+    "title": "借款单预计归还日期变更接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanSettle.html",
+    "path": "/api/openapi/form/loan/settle/part",
+    "title": "借款单还款接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanV2List.html",
+    "path": "/api/openapi/form/v2/loan",
+    "title": "借款单列表V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentAbandon.html",
+    "path": "/api/openapi/form/payment/{formCode}",
+    "title": "付款单作废接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentDetail.html",
+    "path": "/api/openapi/payment/detailInfo/{formCode}",
+    "title": "付款单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentExport.html",
+    "path": "/api/openapi/form/payment/export",
+    "title": "付款单标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentImport.html",
+    "path": "/api/openapi/receive/payment",
+    "title": "付款单导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentList.html",
+    "path": "/api/openapi/form/payment",
+    "title": "付款单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentProcessLogList.html",
+    "path": "/api/openapi/form/payment/processLog/{formCode}",
+    "title": "付款单流程日志查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/PreConsumeDetailUpdate.html",
+    "path": "/api/openapi/receive/application/expense/update",
+    "title": "申请明细更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/PreConsumeUpdate.html",
+    "path": "/api/openapi/receive/application/update",
+    "title": "申请单更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseImport.html",
+    "path": "/api/openapi/receive/application/expense/accrual/import",
+    "title": "关联申请单预提费用导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseQuery.html",
+    "path": "/api/openapi/receive/application/expense/accrual/query",
+    "title": "关联申请单可预提费用明细查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAbandon.html",
+    "path": "/api/openapi/form/preconsume/{formCode}",
+    "title": "申请单作废接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAlter.html",
+    "path": "/api/openapi/receive/application/alter",
+    "title": "申请单变更接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAttachmentPage.html",
+    "path": "/api/openapi/form/preconsume/list-attachment",
+    "title": "申请单附件分页查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAttachmentV2Page.html",
+    "path": "/api/openapi/form/preconsume/v2/list-attachment",
+    "title": "申请单附件分页查询V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/preconsume",
+    "title": "申请单批量打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeChangeManager.html",
+    "path": "/api/openapi/form/preconsume/change/manager",
+    "title": "申请单负责人变更"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeDelete.html",
+    "path": "/api/openapi/form/preconsume/{formCode}",
+    "title": "申请单删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeDetail.html",
+    "path": "/api/openapi/form/preconsume/{formCode}",
+    "title": "申请单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeDetailImport.html",
+    "path": "/api/openapi/receive/application/expense",
+    "title": "申请单申请明细导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeDetailV2.html",
+    "path": "/api/openapi/form/preconsume/detail",
+    "title": "申请单详情V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeDisable.html",
+    "path": "/api/openapi/form/preconsume/disable",
+    "title": "申请单停用接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeExport.html",
+    "path": "/api/openapi/form/preconsume/export",
+    "title": "申请单查询标记"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeImport.html",
+    "path": "/api/openapi/receive/application",
+    "title": "申请单导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeList.html",
+    "path": "/api/openapi/form/preconsume",
+    "title": "申请单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeParticipantAdd.html",
+    "path": "/api/openapi/form/preconsume/participant/add",
+    "title": "申请单允许关联人员新增"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumePrintFileQuery.html",
+    "path": "/api/openapi/form/print/preconsume/{formCode}",
+    "title": "申请单打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeProcessLogList.html",
+    "path": "/api/openapi/form/preconsume/processLog/{formCode}",
+    "title": "申请单流程日志查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeSubmit.html",
+    "path": "/api/openapi/receive/application/submit",
+    "title": "申请单提交接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeV2List.html",
+    "path": "/api/openapi/form/v2/preconsume",
+    "title": "申请单列表V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseAbandon.html",
+    "path": "/api/openapi/form/reimburse/{formCode}",
+    "title": "报销单作废接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseAttachmentList.html",
+    "path": "/api/openapi/form/attachment/reimburse/{formCode}",
+    "title": "报销单附件查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseAttachmentPage.html",
+    "path": "/api/openapi/form/reimburse/list-attachment",
+    "title": "报销单附件分页查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseAttachmentV2Page.html",
+    "path": "/api/openapi/form/reimburse/v2/list-attachment",
+    "title": "报销单附件分页查询V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/reimburse",
+    "title": "报销单批量打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseBillInvoicePage.html",
+    "path": "/api/openapi/form/reimburse/bill-invoice",
+    "title": "报销单月结发票查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDelete.html",
+    "path": "/api/openapi/form/reimburse/{formCode}",
+    "title": "报销单删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDeleteV2.html",
+    "path": "/api/openapi/form/reimburse/{formCode}/{deleteReimburseExpense}",
+    "title": "报销单删除接口V2"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDeleteV3.html",
+    "path": "/api/openapi/form/reimburse/delete",
+    "title": "报销单删除接口V3"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDetail.html",
+    "path": "/api/openapi/form/reimburse/noFile/{formCode}",
+    "title": "报销单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDetail.html",
+    "path": "/api/openapi/form/reimburse/{formCode}",
+    "title": "报销单详情接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseDetailV2.html",
+    "path": "/api/openapi/form/reimburse/detail",
+    "title": "报销单详情V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseExport.html",
+    "path": "/api/openapi/form/reimburse/export",
+    "title": "报销单查询标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseImport.html",
+    "path": "/api/openapi/receive/reimburse",
+    "title": "报销单导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseList.html",
+    "path": "/api/openapi/form/reimburse",
+    "title": "报销单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentExpectedArrivalDateChange.html",
+    "path": "/api/openapi/form/reimburse/prepayment/expected-arrival-date/change",
+    "title": "对公预付预计到票日期批量变更接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentResponsibleChange.html",
+    "path": "/api/openapi/form/reimburse/prepayment/responsible/change",
+    "title": "对公预付责任人批量变更接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrintFileQuery.html",
+    "path": "/api/openapi/form/print/reimburse/{formCode}",
+    "title": "报销单单一打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseProcessLogList.html",
+    "path": "/api/openapi/form/reimburse/processLog/{formCode}",
+    "title": "报销单流程日志查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseSubmit.html",
+    "path": "/api/openapi/receive/submit/reimburse",
+    "title": "单据提交接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseUpdate.html",
+    "path": "/api/openapi/receive/reimburse/update",
+    "title": "报销单更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseV2List.html",
+    "path": "/api/openapi/form/v2/reimburse",
+    "title": "报销单列表V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentAbandon.html",
+    "path": "/api/openapi/form/repayment/{formCode}",
+    "title": "还款单作废"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentBatchPrintFileQuery.html",
+    "path": "/api/openapi/form/print/repayment",
+    "title": "还款单批量打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentDetail.html",
+    "path": "/api/openapi/form/repayment/{formCode}",
+    "title": "还款单详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentExport.html",
+    "path": "/api/openapi/form/repayment/export",
+    "title": "还款单查询标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentImport.html",
+    "path": "/api/openapi/receive/repayment",
+    "title": "还款单写入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentList.html",
+    "path": "/api/openapi/form/repayment",
+    "title": "还款单列表接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentPrintFileQuery.html",
+    "path": "/api/openapi/form/print/repayment/{formCode}",
+    "title": "还款单单一打印文件查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentProcessLogList.html",
+    "path": "/api/openapi/form/repayment/processLog/{formCode}",
+    "title": "还款单流程日志查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/erternal-scene/externalSystemCandidiate.html",
+    "path": "/api/openapi/process/externalSystemCandidate/resetCandidate",
+    "title": "获取外部系统审批人"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/erternal-scene/externalSystemCandidiate.html",
+    "path": "/api/openapi/process/externalSystemCandidate/resetForEachCandidate",
+    "title": "获取外部系统审批人"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/erternal-scene/externalSystemWriteLog.html",
+    "path": "/api/openapi/process/logs",
+    "title": "外部流程日志导入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/erternal-scene/processLogView.html",
+    "path": "/api/openapi/process/logs/view/REIMBURSE/MK24030139",
+    "title": "获取单据流程预演"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/erternal-scene/processLogView.html",
+    "path": "/api/openapi/process/logs/view/{formType}/{formCode}",
+    "title": "获取单据流程预演"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/operation/approvalAgree.html",
+    "path": "/api/openapi/process/form-operation/aprrovalAgree",
+    "title": "单据审批通过"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/operation/counterSign.html",
+    "path": "/api/openapi/process/form-operation/aprrovalCounterSign",
+    "title": "单据加签"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/operation/recall.html",
+    "path": "/api/openapi/process/form-operation/recall",
+    "title": "单据召回"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/operation/reject.html",
+    "path": "/api/openapi/process/form-operation/aprrovalReject",
+    "title": "单据审批驳回（拒绝）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/subprocess/subprocessRelation.html",
+    "path": "/api/openapi/process/subProcess/addFormRelation",
+    "title": "子流程节点数据回写说明"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/fetchRecallableNodes.html",
+    "path": "/api/openapi/process/web-hook/history/tasks/{taskId}",
+    "title": "WebHook获取可驳回节点"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/fetchWebhookData.html",
+    "path": "/api/openapi/process/web-hook/application/{formCode}",
+    "title": "查询webhook数据接口(已废弃)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/fetchWebhookData.html",
+    "path": "/api/openapi/process/web-hook/reimburse/{formCode}",
+    "title": "查询webhook数据接口(已废弃)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/rejectToAnyNode.html",
+    "path": "/api/openapi/process/v3/web-hook",
+    "title": "Webhook节点状态更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/commonUpdateCustomFields.html",
+    "path": "/api/openapi/form/customFields/update",
+    "title": "修改单据自定义字段"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/travelRouteUpdateCustomFields.html",
+    "path": "/api/openapi/form/travelRoute/customFields/update",
+    "title": "修改行程自定义字段"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/updateAttachment.html",
+    "path": "/api/openapi/form/attachment/update/CONTRACT",
+    "title": "修改单据自定义字段（附件）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/updateAttachment.html",
+    "path": "/api/openapi/form/attachment/update/LOAN",
+    "title": "修改单据自定义字段（附件）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/updateAttachment.html",
+    "path": "/api/openapi/form/attachment/update/PRECONSUME",
+    "title": "修改单据自定义字段（附件）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/updateAttachment.html",
+    "path": "/api/openapi/form/attachment/update/REIMBURSE",
+    "title": "修改单据自定义字段（附件）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateCustomFields/updateAttachment.html",
+    "path": "/api/openapi/form/attachment/update/REPAYMENT",
+    "title": "修改单据自定义字段（附件）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormFlowStatus.html",
+    "path": "/api/openapi/process/web-hook/form/status",
+    "title": "webhook单据流程状态变更"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormName.html",
+    "path": "/api/openapi/process/web-hook/edit/formName",
+    "title": "修改单据的单据名称"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceAccountBook.html",
+    "path": "/api/openapi/invoice-ledger/list-invoice-info",
+    "title": "发票台账查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceAccountBookV2.html",
+    "path": "/api/openapi/invoice-ledger/v2/list-invoice-info",
+    "title": "发票台账查询V2接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceExport.html",
+    "path": "/api/openapi/invoice/stateDefinition",
+    "title": "发票台账标记接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceImport.html",
+    "path": "/api/openapi/invoice/import",
+    "title": "发票导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoicePicImport.html",
+    "path": "/api/openapi/invoice/import-invoice-pic",
+    "title": "发票文件导入（含OCR识别）接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceSignFailList.html",
+    "path": "/api/openapi/sign/list-invoice-fail",
+    "title": "查询发票袋下未匹配的发票数据"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceSignList.html",
+    "path": "/api/openapi/sign/list-invoice",
+    "title": "查询智能签收扫描发票的数据"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthImport.html",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "title": "公司抬头可见性批量导入（增量更新）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthScopeBatchDel.html",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "title": "公司抬头可见性批量删除"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthScopeSearch.html",
+    "path": "/api/openapi/legalEntity/list/legal-entity/auth-scope",
+    "title": "公司抬头可见性分页查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuxiliaryImport.html",
+    "path": "/api/openapi/legalEntity/auxiliaries/save",
+    "title": "批量导入附属公司抬头信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityBatchDel.html",
+    "path": "/api/openapi/legalEntity",
+    "title": "公司抬头批量删除"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityDefaultPaymentAccount.html",
+    "path": "/api/openapi/legalEntity/payment/account/default/{legalEntityBizCode}",
+    "title": "获取公司抬头默认支付账户"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityImport.html",
+    "path": "/api/openapi/legalEntity/data/detail",
+    "title": "批量导入公司抬头信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/legal-entity/legalEntityListQuery.html",
+    "path": "/api/openapi/legalEntity/data",
+    "title": "公司抬头查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/location/placeFullCodeQuery.html",
+    "path": "/api/openapi/location/parent/level/info",
+    "title": "根据fullcode查询地址层级"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/batchDeleteDepartment.html",
+    "path": "/api/openapi/org/department/batch",
+    "title": "批量删除部门接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/batchSaveDepartment.html",
+    "path": "/api/openapi/org/department/batch",
+    "title": "批量同步部门接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/departmentListSearch.html",
+    "path": "/api/openapi/org/department/search",
+    "title": "部门列表查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/departmentListSearchV2.html",
+    "path": "/api/openapi/org/department/search/v2",
+    "title": "部门列表查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/departmentQuery.html",
+    "path": "/api/openapi/dept/child",
+    "title": "指定部门的一级子部门查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/getDepartmentRoot.html",
+    "path": "/api/openapi/org/root/department",
+    "title": "获取根部门信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/department/group/batchSaveDepartmentGroup.html",
+    "path": "/api/openapi/org/department/group/batch",
+    "title": "部门分类批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/authorizeWhenDimissing.html",
+    "path": "/api/openapi/auth/resign",
+    "title": "离职交接授权"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/batchDeleteEmployee.html",
+    "path": "/api/openapi/employee/batch",
+    "title": "员工批量离职接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee-dingtalk.html",
+    "path": "/api/openapi/employee/dingTalk/batch",
+    "title": "员工批量修改接口-钉版"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee-part.html",
+    "path": "/api/openapi/employee/part/batch",
+    "title": "员工部分信息批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee.html",
+    "path": "/api/openapi/employee/batch",
+    "title": "员工批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/employeeDetails.html",
+    "path": "/api/openapi/employee/details",
+    "title": "根据工号查询员工详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/employeeIdMapDingtalk.html",
+    "path": "/api/openapi/employee/search/user/ids",
+    "title": "员工工号和钉钉userId的互查"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/employeeListQuery.html",
+    "path": "/api/openapi/employee/basic/information",
+    "title": "员工列表查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/employeeListQueryV2.html",
+    "path": "/api/openapi/employee/basic/information/v2",
+    "title": "员工列表查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/queryDepartmentByemployeeId.html",
+    "path": "/api/openapi/employee/dept",
+    "title": "根据工号查询部门详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/queryEmployeesByDepartmentCode.html",
+    "path": "/api/openapi/employee/basic/queryByDepartmentCode",
+    "title": "根据部门编码查询部门及子部门下的员工"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/employee/removeEmployeesFromDepartment.html",
+    "path": "/api/openapi/employee/changeDepartments/batch",
+    "title": "移除部门中的员工"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/role/queryRoleAssignment.html",
+    "path": "/api/openapi/role/assignment",
+    "title": "角色授权信息查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/role/roleQuerey.html",
+    "path": "/api/openapi/role/list",
+    "title": "角色查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/addUserSubgroupAssignee.html",
+    "path": "/api/openapi/user/group/sub/assignee",
+    "title": "用户组子组人员新增接口（增量更新）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/batchSaveLevel.html",
+    "path": "/api/openapi/class/position",
+    "title": "职级同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/batchSavePosition.html",
+    "path": "/api/openapi/position",
+    "title": "职位同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteLevel.html",
+    "path": "/api/openapi/class/position/{businessCode}",
+    "title": "职级删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deletePosition.html",
+    "path": "/api/openapi/position/{businessCode}",
+    "title": "职位删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserGroup.html",
+    "path": "/api/openapi/usergroup/UG2112061LIKPQTO",
+    "title": "用户组删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserGroup.html",
+    "path": "/api/openapi/usergroup/{bizCode}",
+    "title": "用户组删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroup.html",
+    "path": "/api/openapi/user/group/sub",
+    "title": "用户组子组删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroupAssignee.html",
+    "path": "/api/openapi/user/group/sub/assignee",
+    "title": "用户组子组成删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html",
+    "path": "/api/openapi/usergroup",
+    "title": "用户组保存接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryClassPosition.html",
+    "path": "/api/openapi/class/position/query",
+    "title": "职级列表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryPosition.html",
+    "path": "/api/openapi/position/query",
+    "title": "职位列表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/querySubUserGroup.html",
+    "path": "/api/openapi/usergroup/sub/list",
+    "title": "根据用户组查询子组接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryUserGroupByCategory.html",
+    "path": "/api/openapi/usergroup/list",
+    "title": "根据分类编码查询用户组接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryUserGroupByCategoryV2.html",
+    "path": "/api/openapi/usergroup/list/v2",
+    "title": "根据分类编码查询用户组接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryUserSubgroupAssignee.html",
+    "path": "/api/openapi/sub/group/user",
+    "title": "用户组子组人员查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/queryUserSubgroupAssigneeV2.html",
+    "path": "/api/openapi/sub/group/user/v2",
+    "title": "用户组子组人员查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/org/userGroup/updateUserGroupDefaultGroup.html",
+    "path": "/api/openapi/usergroup/update/default/assignee",
+    "title": "用户组默认分组更新接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/calloutFailureQuery.html",
+    "path": "/openapi/callout/query",
+    "title": "回调失败查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/calloutIntegration-2.0.html",
+    "path": "/api/openapi/auth/login",
+    "title": "待办消息对接-2.0"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/calloutIntegration-2.0.html",
+    "path": "/api/openapi/callback",
+    "title": "待办消息对接-2.0"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/calloutIntegration-3.0.html",
+    "path": "/api/openapi/callout/v3/query",
+    "title": "待办消息对接-3.0（回调模式）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/calloutIntegration-3.0.html",
+    "path": "/api/openapi/callout/v3/update",
+    "title": "待办消息对接-3.0（回调模式）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/cityGroupSelectInterface.html",
+    "path": "/api/openapi/place/category",
+    "title": "城市分组查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/customObject/listCustomObject.html",
+    "path": "/api/openapi/custom/search",
+    "title": "查询业务实例列表（台账）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/getUserApproveAccountDetailByEmployeeId.html",
+    "path": "/api/openapi/employee/backlog/approval/count/{employeeId}",
+    "title": "根据工号查询员工审批待办数量详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/getUserApproveAccountDetailByEmployeeId.html",
+    "path": "/api/openapi/employee/backlog/settle/count/{employeeId}",
+    "title": "根据工号查询员工审批待办数量详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/getUserApproveAccountDetailByEmployeeId.html",
+    "path": "/api/openapi/employee/backlog/sign/count/{employeeId}",
+    "title": "根据工号查询员工审批待办数量详情"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/listAllThirdParty.html",
+    "path": "/api/openapi/platform/list",
+    "title": "获取所有第三方平台接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/queryAllMemus.html",
+    "path": "/api/openapi/menu/list",
+    "title": "获取全部菜单"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/queryAuthedMenus.html",
+    "path": "/api/openapi/menu/authed/list/{employeeId}",
+    "title": "获取授权菜单"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/userDelegationBatchDelete.html",
+    "path": "/api/openapi/user-delegation/batch/delete",
+    "title": "常规授权批量删除"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/userDelegationBatchSave.html",
+    "path": "/api/openapi/user-delegation/batch/save",
+    "title": "常规授权批量创建/更新"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/other/userDelegationList.html",
+    "path": "/api/openapi/user-delegation/list",
+    "title": "授权管理信息接口查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/BatchMarkingOfDocforSuccessPayment.html",
+    "path": "/api/openapi/settle/installment",
+    "title": "单据批量标记支付成功"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/BatchMarkingOfDocforSuccessPayment.html",
+    "path": "/api/openapi/settle/loan",
+    "title": "单据批量标记支付成功"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/BatchMarkingOfDocforSuccessPayment.html",
+    "path": "/api/openapi/settle/reimburse",
+    "title": "单据批量标记支付成功"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/FindPaySuccessList.html",
+    "path": "/api/openapi/paymenttransaction/paid/list",
+    "title": "已支付列表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/FindPayingOrders.html",
+    "path": "/api/openapi/paymenttransaction/list",
+    "title": "获取导出中的支付单列表"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/FindResult.html",
+    "path": "/api/openapi/paymenttransaction/result/query/{formCode}",
+    "title": "根据单据号查询支付单"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/PayEdit.html",
+    "path": "/api/openapi/paymenttransaction/edit",
+    "title": "支付单编辑"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/PayRefund.html",
+    "path": "/api/openapi/paymenttransaction/refund",
+    "title": "支付退回"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/PaySplit.html",
+    "path": "/api/openapi/paymenttransaction/split",
+    "title": "支付单拆分"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/ReceiptAssociated.html",
+    "path": "/api/openapi/paymenttransaction/update/e-receipt",
+    "title": "银企回单附件关联流水"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/ReceiptUpload.html",
+    "path": "/api/openapi/paymenttransaction/upload",
+    "title": "银企回单附件上传"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettleFormReback.html",
+    "path": "/api/openapi/process/settle/history/tasks",
+    "title": "结算中单据驳回接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettleFormReback.html",
+    "path": "/api/openapi/settle/reject/loan",
+    "title": "结算中单据驳回接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettleFormReback.html",
+    "path": "/api/openapi/settle/reject/reimburse",
+    "title": "结算中单据驳回接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettleHistoryTasks.html",
+    "path": "/api/openapi/process/settle/history/tasks",
+    "title": "获取可驳回节点接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/installment/{formCode}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/installment/{formCode}/{employeeId}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/loan/{formCode}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/loan/{formCode}/{employeeId}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/reimburse/{formCode}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "path": "/api/openapi/settle/reimburse/{formCode}/{employeeId}",
+    "title": "支付节点标记已完成"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/pay/UpdatePayStatus.html",
+    "path": "/api/openapi/paymenttransaction/update",
+    "title": "更新支付结果"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/employee/batchDeleteEmployee.html",
+    "path": "/api/platform/employee/batch",
+    "title": "员工批量离职接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/employee/batchSaveEmployee.html",
+    "path": "/api/platform/employee/batch",
+    "title": "员工批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/employee/partBatchSaveEmployee.html",
+    "path": "/api/platform/employee/part/batch",
+    "title": "员工部分信息批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/enterprise/createEnterprise.html",
+    "path": "/api/platform/enterprise/create",
+    "title": "平台级接口，创建企业"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/enterprise/getEnterpriseCodeBySourceId.html",
+    "path": "/api/platform/enterprise/ent-code",
+    "title": "平台级接口，根据source-id获取企业编码"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/express/expressUpdateStatus.html",
+    "path": "/api/platform/express/updateStatus",
+    "title": "快递回调接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/formSubType/formSubTypeQuery.html",
+    "path": "/api/platform/formSubType/query",
+    "title": "平台级接口，单据小类查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/license/changeLicenseFunction.html",
+    "path": "/api/platform/license/assignment/change",
+    "title": "修改license功能接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/messages/message.html",
+    "path": "/api/platform/message/v1/batch_send",
+    "title": "平台级消息推送接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/org/batchDeleteOrg.html",
+    "path": "/api/platform/org/department/batch",
+    "title": "批量删除部门接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/org/batchSaveOrg.html",
+    "path": "/api/platform/org/department/batch",
+    "title": "批量同步部门接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableAllocationForms.html",
+    "path": "/api/platform/receivable-payable/allocation-forms",
+    "title": "应收应付业务对接分摊表单查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeFields.html",
+    "path": "/api/platform/receivable-payable/form-sub-types/fields",
+    "title": "应收应付业务对接报销单字段查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeList.html",
+    "path": "/api/platform/receivable-payable/form-sub-types",
+    "title": "应收应付业务对接报销单单据小类查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/receive/receiveExpense.html",
+    "path": "/api/platform/receive/expense",
+    "title": "平台级费用导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/receive/receiveReimburse.html",
+    "path": "/api/platform/receive/reimburse",
+    "title": "平台级报销单导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/sso.html",
+    "path": "/api/platform/auth/authorize",
+    "title": "平台级接口调用说明"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/platform/sso/getSsoUrl.html",
+    "path": "/api/platform/sso",
+    "title": "获取单点登录url"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/categoryImport.html",
+    "path": "/api/openapi/reference/data/category",
+    "title": "批量导入选项(自定义档案)分类信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/detailBatchDel.html",
+    "path": "/api/openapi/reference/data/detail/batch/delete/V2",
+    "title": "批量删除选项(自定义档案)信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/detailImport.html",
+    "path": "/api/openapi/reference/data/detail",
+    "title": "批量导入选项(自定义档案)信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/disableDetail.html",
+    "path": "/api/openapi/reference/data/detail/update",
+    "title": "更新自定义档案的指定选项(目前仅支持停，启用)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/getDetailByBizCode.html",
+    "path": "/api/openapi/reference/data/detail/{referenceDataBizCode}/{bizCode}",
+    "title": "选项详情查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/queryDetail.html",
+    "path": "/api/openapi/reference/data/detail/query",
+    "title": "根据选项编码或者名称模糊查询选项信息(带分页)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/queryDetailV2.html",
+    "path": "/api/openapi/reference/v2/data/detail/query",
+    "title": "选项列表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/reference-data-detail/queryReferenceData.html",
+    "path": "/api/openapi/reference/data/query",
+    "title": "自定义档案列表查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/sign/signInvoice.html",
+    "path": "/api/openapi/sign/invoice/url",
+    "title": "签收流程发票导入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/sign/smartSignQuery.html",
+    "path": "/api/openapi/sign/query/completed",
+    "title": "已签收查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tax-management/batchSync.html",
+    "path": "/api/openapi/tax/management/batch-sync",
+    "title": "税率批量同步接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tax-management/query.html",
+    "path": "/api/openapi/tax/management/query",
+    "title": "税率查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/deleteTradingPartner.html",
+    "path": "/api/openapi/tradingPartner/batch/delete",
+    "title": "往来单位删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/deleteTradingPartnerAccount.html",
+    "path": "/api/openapi/tradingPartner/accounts",
+    "title": "往来单位账号删除接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/listTradingPartner.html",
+    "path": "/api/openapi/tradingPartner/list",
+    "title": "查询往来单位详情列表(已弃用)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/listTradingPartner_V2.html",
+    "path": "/api/openapi/tradingPartner/list/V2",
+    "title": "查询往来单位详情列表"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/queryValidTradingPartner.html",
+    "path": "/api/openapi/tradingPartner/validBizCode",
+    "title": "查询有效往来单位编码"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartner.html",
+    "path": "/api/openapi/tradingPartner/batch/save",
+    "title": "导入往来单位信息"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartnerAccount.html",
+    "path": "/api/openapi/tradingPartner/batch/account/save",
+    "title": "保存往来单位账户"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartnerScope.html",
+    "path": "/api/openapi/tradingPartner/batch/scope/save",
+    "title": "全量导入往来单位信息授权范围（覆盖模式）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartnerScopeIncrement.html",
+    "path": "/api/openapi/tradingPartner/batch/scope/save/increment",
+    "title": "增量导入往来单位信息授权范围（追加模式）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/VoucherTransitQuery2.0.html",
+    "path": "/api/openapi/voucher/transit/query",
+    "title": "中转科目查询2.0"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/accountingRelatedList.html",
+    "path": "/api/openapi/dingtalk/accounting/related/list/{financeCode}/{bookBizCode}",
+    "title": "获取账套关联的会计科目列表"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/accountingSubjectCustomizeMappingQuery.html",
+    "path": "/api/openapi/dingtalk/accounting/mapping/{voucherType}",
+    "title": "自定义科目卡片映射"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherAccountingSubjectCustomoptionDelete.html",
+    "path": "/api/openapi/voucher/accountingsubject/customoption/delete/attribute",
+    "title": "费用性质配置属性指定删除"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherAccountingSubjectCustomoptionImport.html",
+    "path": "/api/openapi/voucher/accountingsubject/customoption/import",
+    "title": "费用性质写入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherAccountingSubjectCustomoptionImportIncremental.html",
+    "path": "/api/openapi/voucher/accountingsubject/customoption/import/incremental",
+    "title": "费用性质增量写入接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/currency/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/department/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/employee/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/optiongroup/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/optionitem/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingImport.html",
+    "path": "/api/openapi/voucher/mapping/tradingpartner/import",
+    "title": "不匹配数据映射写入"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_currency.html",
+    "path": "/api/openapi/voucher/mapping/currency/list",
+    "title": "凭证不匹配数据映射查询接口--币种"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_department.html",
+    "path": "/api/openapi/voucher/mapping/department/new/list",
+    "title": "凭证不匹配数据映射查询接口--部门"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_employee.html",
+    "path": "/api/openapi/voucher/mapping/employee/list",
+    "title": "凭证不匹配数据映射查询接口--人员"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_optionGroup.html",
+    "path": "/api/openapi/voucher/mapping/optionGroup/list",
+    "title": "凭证不匹配数据映射查询接口--自定义档案（选项）组别"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_optionItem.html",
+    "path": "/api/openapi/voucher/mapping/optionItem/list",
+    "title": "凭证不匹配数据映射查询接口--自定义档案（选项）选项"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_page.html",
+    "path": "/api/openapi/voucher/mapping/page",
+    "title": "凭证不匹配数据映射查询接口--分页查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_pageV2.html",
+    "path": "/api/openapi/voucher/mapping/v2/page",
+    "title": "凭证不匹配数据映射查询接口--分页查询V2(分页优化)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_tradingpartner.html",
+    "path": "/api/openapi/voucher/mapping/tradingpartner/list",
+    "title": "凭证不匹配数据映射查询接口--往来单位"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html",
+    "path": "/api/openapi/voucher/{formDataCode}",
+    "title": "凭证查询"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_detail.html",
+    "path": "/api/openapi/dingtalk/voucher/generate/list",
+    "title": "凭证模版-详情查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_import.html",
+    "path": "/api/openapi/dingtalk/voucher/import/result",
+    "title": "凭证模版-结果回写接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_list.html",
+    "path": "/api/openapi/dingtalk/voucher/info/list",
+    "title": "凭证模版-列表查询接口(已弃用)"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_listV2.html",
+    "path": "/api/openapi/dingtalk/voucher/info/v2/list",
+    "title": "凭证模版-列表查询接口（分页优化）"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/voucher/voucherTax_rateCodeQuery.html",
+    "path": "/api/openapi/voucher/tax_rate/code",
+    "title": "税码查询接口"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/queryFields/withholdingTaxOutput.md",
+    "path": "/api/openapi/account-book/expense/search",
+    "title": "国际税务明细",
+    "evidence_category": "raw_markdown_cross_reference"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/forms/queryFields/withholdingTaxOutput.md",
+    "path": "/api/openapi/form/reimburse/detail",
+    "title": "国际税务明细",
+    "evidence_category": "raw_markdown_cross_reference"
+  },
+  {
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/queryFormTasks.html",
+    "path": "/form/{formType}/tasks",
+    "title": "查询单据任务接口文档",
+    "method": "POST",
+    "evidence_category": "explicit_operation_nonstandard_prefix",
+    "gateway_prefix_status": "not_specified"
+  }
+]

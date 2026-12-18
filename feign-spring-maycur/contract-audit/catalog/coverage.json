@@ -1,0 +1,1267 @@
+[
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.thirdparty.ThirdPartyPlatformApi",
+    "source": "https://openapi-ng.maycur.com/other/listAllThirdParty.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 6,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 8,
+    "tests": [
+      "listsThirdPartyPlatformsWithSharedEnterpriseToken",
+      "acceptsEmptyPlatformCatalog",
+      "preservesPlatformBusinessFailure",
+      "rejectsMalformedPlatformResponse"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.thirdparty.model.ThirdPartyPlatformResponse": "2d9721fa1224b801d5cb56062d037e09a4e58da7dae452c89f9bb0ba677a96d6",
+      "cn.smallstrides.feign.spring.maycur.thirdparty.model.ThirdPartyPlatform": "745d1afc67f5807c0e245075018f9af126d1660100fdc197e492eae05d01822b"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.platform.login.MaycurPlatformLoginApi",
+    "source": "https://openapi-ng.maycur.com/platform/sso.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 9,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "platformQueryAndEnterpriseCallsKeepSeparateCredentials",
+      "platformSignatureAndExplicitLifetimeAreCorrect",
+      "platformAuthorizationFailureDoesNotQuery",
+      "platformQueryFailurePreservesBusinessEnvelope",
+      "invalidPlatformQueryDoesNotAuthenticate",
+      "platformOptionalFieldsAndLargePageSizeArePreserved",
+      "opaquePlatformTokenRequiresExplicitLifetime",
+      "jwtExpirationProvidesCacheBoundary",
+      "directPlatformLoginRetainsCompleteResponse",
+      "platformLoginHttpFailureIsNotRetried",
+      "platformFullLoggingRedactsAllCredentialForms"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.platform.login.model.PlatformCredentials": "26b4975894798606abd91a34051db80f24a2e0bc68cff7e1e212a86c9bf7bb48",
+      "cn.smallstrides.feign.spring.maycur.platform.login.model.PlatformAuthorizeRequest": "985fc3d5fa58bcd79df289e693af7149380831e18e126364c2e11af7fcef3e63",
+      "cn.smallstrides.feign.spring.maycur.platform.login.model.PlatformAuthorizeResponse": "8c741b1b9bd5cb5e5ad80040cc66e3f215720326343db91ef7d46f75342fa12d"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.platform.formsubtype.PlatformFormSubTypeApi",
+    "source": "https://openapi-ng.maycur.com/platform/formSubType/formSubTypeQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 14,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 18,
+    "tests": [
+      "platformQueryAndEnterpriseCallsKeepSeparateCredentials",
+      "platformSignatureAndExplicitLifetimeAreCorrect",
+      "platformAuthorizationFailureDoesNotQuery",
+      "platformQueryFailurePreservesBusinessEnvelope",
+      "invalidPlatformQueryDoesNotAuthenticate",
+      "platformOptionalFieldsAndLargePageSizeArePreserved",
+      "opaquePlatformTokenRequiresExplicitLifetime",
+      "jwtExpirationProvidesCacheBoundary",
+      "directPlatformLoginRetainsCompleteResponse",
+      "platformLoginHttpFailureIsNotRetried",
+      "platformFullLoggingRedactsAllCredentialForms"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.platform.formsubtype.model.PlatformFormSubTypeRequest": "1cc6a767dd9bf5e2034b2c6897f4a79ca8a134d6ae2539bfff107d471d947fd5",
+      "cn.smallstrides.feign.spring.maycur.platform.formsubtype.model.PlatformFormSubTypePage": "8047564a83b341d98b7979c0bc22e7a98da525be90d1a1869943e5cc693e4e1b",
+      "cn.smallstrides.feign.spring.maycur.platform.formsubtype.model.PlatformFormSubType": "e285a75116768a9b995a4da5d310b82482c0ab2e3f16a6ec9b06ae101f0a0e11",
+      "cn.smallstrides.feign.spring.maycur.platform.formsubtype.model.PlatformFormSubTypeResponse": "e09d50d039a9068f156d0f5a5acc79a4daead5f37683f51b087be3794dd32b40"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/getDepartmentRoot.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 24,
+    "tests": [
+      "queriesRootWithSharedEnterpriseAuthentication"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.RootDepartment": "c3edf828b639775693b2654e04c96b1299a1297eacc2814a3591baf405bb4359",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/departmentListSearch.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 19,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 41,
+    "tests": [
+      "searchesV1WithOffsetAndCompleteDepartmentFields"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentSearchRequest": "5824b4186d96bb0fba23cc4b9258f54a5b0a8ed36eb2087aeb74a22fb29aea17",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentPage": "214f8132c13a746a6c20a8ea8b0242eb47f550b5a75ed48967396f479457e4f6",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentRecord": "fc42d155794559a8585203f9287272b622f8888374967a7a137d75853f6e2296",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/departmentListSearchV2.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 20,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 41,
+    "tests": [
+      "searchesV2WithUpdatedFieldsAndPageNumber"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentSearchV2Request": "e29684b1b3ad68555ebe3908992f854f6d60783af8f534c1cc738ccf3a6132a6",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentV2Page": "b56c4a6243b4e2615b21da6d783f2b6d632cd9f4084cd304d6ec726188ac3008",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentRecord": "fc42d155794559a8585203f9287272b622f8888374967a7a137d75853f6e2296",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/departmentQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 7,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 26,
+    "tests": [
+      "queriesFirstLevelChildren"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentChildrenRequest": "ee908f8d3f5c6cec90c0562ee9e933099061c386dbd70b053ca004e61a38092f",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentChild": "914023f183efdc2b8b2c5e5c1df71c588bc4acd4da2bf184d3eafdf6db177d6f",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentChildren": "7d69df7257bee6ffc5be7e87a2a5c6527469bc968f7f6f130d489ef62ddd6584"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/batchSaveDepartment.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 17,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 58,
+    "tests": [
+      "savesDepartmentBatchAsArray"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.SaveDepartmentRequest": "95d9d761d3bb228f6bc9975bdd4b19de7e70a93f43557030c9efcc908bfe6e00",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DepartmentVisibilityTarget": "ecf915108fb1498e1a577e47f7769edb9cd976887bde62437ce2978ebdcb7758",
+      "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi": "a9b07a778a3f3b846b804aafefae494939b926579b34ac25ad75ab6b58120548",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/batchDeleteDepartment.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 2,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "deletesDepartmentBatchAsArray"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi": "a9b07a778a3f3b846b804aafefae494939b926579b34ac25ad75ab6b58120548",
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.DeleteDepartmentRequest": "b99e319704b4ddc6745d988bd91a9db9368bf3e88cfc7fbcea5811ed92f18893",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi",
+    "source": "https://openapi-ng.maycur.com/org/department/group/batchSaveDepartmentGroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 7,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 17,
+    "tests": [
+      "savesDepartmentCategories"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.department.model.SaveDepartmentGroupRequest": "95a268eb904380c1a85e00346c04b9aea2479e4131c7784bc1534fd93d693d22",
+      "cn.smallstrides.feign.spring.maycur.organization.department.DepartmentApi": "a9b07a778a3f3b846b804aafefae494939b926579b34ac25ad75ab6b58120548",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 46,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 66,
+    "tests": [
+      "savesNestedUserGroupsWithoutChangingAmbiguousFields",
+      "preservesPerGroupFailuresWithoutRetry"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupInput": "59890bb830faeed13103cba27c0174b3c1e9c48c16eff3e370d753d450f97af3",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserSubgroupInput": "a2d9fc4b3fdae572cae51d4719eaa63d0a18df3f5f11a70d11960f51cf66e8ce",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupCondition": "29a0895255085ef4654f0b4cd955cd431a1a68880e8e5289e2e824b18bdb9823",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.InternalReferenceCondition": "c6215a45fb6bd75a5b468d2416b9f3546caab2daa260af6ede91d7d53debe799",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.ExternalReferenceCondition": "8f7f9c705de5111c321644622245a3ef3057b7b3df0fcabac936f1b0c469d767",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.ExternalReferenceOption": "06d9e72a8a84d6a44633cc7e1be1eb10cbc0a66c0764dcd33ea2673700d8551f",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.DefaultSubgroupInput": "4bff3637ab9ee87e1bb404e16db3b3fe7bbbd36e77a96e83242e0966c30f9018",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.ExpenseAmountCondition": "b237d770f17fbb5db28bbfbfe56aaf60e5e581bd94449d6c1192b0fe71be5ec7",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.LoanAmountCondition": "7084a29a8f68ffd43f25e809afeaa83ff482dfd376d5c765c4c9ceb30994eaa2",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SaveUserGroupsRequest": "9bfa1ecfe15a1d18d9923f36c36967f95ac8197a117aed1ba373dfd2116a182e",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupBatchFailure": "6b6662dd8199c0868fba5f8bdb6d6b7b7d2e63d9b9b24b144eecf460d4fb00c6"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserGroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 0,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 5,
+    "tests": [
+      "deletesGroupByBusinessCode"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryUserGroupByCategory.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 14,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 22,
+    "tests": [
+      "queriesUserGroupsWithLegacyOffset"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupQueryRequest": "71191ccb971fdef3779da9c89827285e8a69e5d4e4136beb372cda65c27196e7",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupPage": "9bc8b15c439e71b9db37623d7fd77a4d922cdfa547df1bf72ba79a2f289a2ed4",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupRecord": "5a4e6dfbf31e486f2d3a07671cb5f724be399b24c1225cbbcddc67f74b06ed08",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.GroupCompany": "cb6b35af48a534899fce94d8363213b474f1874ceb2abd2519dd075e26d43eed",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryUserGroupByCategoryV2.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 12,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 19,
+    "tests": [
+      "queriesUserGroupsWithV2PageNumber"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupV2QueryRequest": "451189ca36e31445a9a1910794018ce7f0f912ac71b24f2c56efeef3c016ae94",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupV2Page": "84df2d46c6892d7406dc7203944e28c24a45f099ee90dcb35eeaa7578ce1ac45",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupRecord": "5a4e6dfbf31e486f2d3a07671cb5f724be399b24c1225cbbcddc67f74b06ed08",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.GroupCompany": "cb6b35af48a534899fce94d8363213b474f1874ceb2abd2519dd075e26d43eed",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/querySubUserGroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 8,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 13,
+    "tests": [
+      "queriesSubgroupDefaultFlags"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupQueryRequest": "e189201176eab016092dbb590e7b28ef3660a266a56f8645eb360a1c6682ca02",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupPage": "f4088bb3ec011f6382313f0ab187bf0c3875948d3ef1148661e2b6a387550674",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupRecord": "4991ee41c077391f5852212444867ab47f5ef13e9fe2add002c26327f1a649e1",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryUserSubgroupAssignee.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 25,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 30,
+    "tests": [
+      "queriesLegacySubgroupMembers"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupMembersRequest": "65e567871be4df601fd87ca75bbde5a37396e7b44eaabb523a8fba6a6fdb68d9",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupMembersPage": "6a29ee50b147874791aab1c0b2a95eb22a1ee7304076b1f71a27e217d9a05b9c",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.GroupEmployee": "a1ee4b6ed8d70317dc80b2f0bfd40c0097a0967d4984e884d505758038c7fbf7",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryUserSubgroupAssigneeV2.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 9,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 14,
+    "tests": [
+      "queriesV2SubgroupMembers"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupMembersRequest": "65e567871be4df601fd87ca75bbde5a37396e7b44eaabb523a8fba6a6fdb68d9",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.SubgroupMembersV2Page": "71ed173c73904c8bcd9b90c36ee5b1df61683c33ae4a7665db0388a7b4014330",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.GroupEmployee": "a1ee4b6ed8d70317dc80b2f0bfd40c0097a0967d4984e884d505758038c7fbf7",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/addUserSubgroupAssignee.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 3,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 9,
+    "tests": [
+      "changesSubgroupMembersWithoutReplacingTheGroup"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.ChangeSubgroupMembersRequest": "b5a2b2e2e4599f5774f298c1e8bd18cdaffcac512a7451b0fdd19e1764fe0cd7",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroupAssignee.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 3,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 9,
+    "tests": [
+      "changesSubgroupMembersWithoutReplacingTheGroup"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.ChangeSubgroupMembersRequest": "b5a2b2e2e4599f5774f298c1e8bd18cdaffcac512a7451b0fdd19e1764fe0cd7",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 2,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 8,
+    "tests": [
+      "deletesOnlySelectedSubgroups"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.DeleteSubgroupsRequest": "8c750aaf6c6279d16a90fb8a466e41807c2fcea97b9c8346bded6dfb11c3db70",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.usergroup.UserGroupApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/updateUserGroupDefaultGroup.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 3,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "updatesDefaultGroupMembershipWithDataWrapper"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UpdateDefaultGroupMembersRequest": "7463c7ee49516ea7184e093d1d7764982cadee37f42575247501cbf383d41276",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.DefaultGroupMembersInput": "86f686fdef7d50e99504ead635db80bbf688c40e3c6434d8cad39d4669c80c89",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.usergroup.model.UserGroupBatchFailure": "6b6662dd8199c0868fba5f8bdb6d6b7b7d2e63d9b9b24b144eecf460d4fb00c6"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/batchSavePosition.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 10,
+    "tests": [
+      "synchronizesAndDeletesPositionsAndGrades"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.position.model.SavePositionRequest": "83ee2f8e3c01d5f4f2b464824ca2f035660f54933ea04c902e262c9b515884f1",
+      "cn.smallstrides.feign.spring.maycur.organization.position.model.PositionInput": "518c8c63464602f5e2c25fccacebe11f36c70f03d6a1fa255e6d0b92a47e5b44",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryPosition.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 14,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 16,
+    "tests": [
+      "queriesPositionsAndGradesWithUpdateBounds"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.position.model.PositionQueryRequest": "f24754b10e3f1e90933b8e541f224a62f0b569e3520fa4f0e8e79fa296c4fdc2",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.position.model.PositionRecord": "ee7f934e9fcb01830b3ca7c9f174de9a98726817537c1164afe10015d54fc1fe",
+      "cn.smallstrides.feign.spring.maycur.organization.position.model.PositionPage": "bf8b1a0070236f44627a591b95a014f6e34498c18a1c4908eea117199f87b9be"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.position.PositionApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deletePosition.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 0,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 4,
+    "tests": [
+      "synchronizesAndDeletesPositionsAndGrades"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/batchSaveLevel.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 7,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 12,
+    "tests": [
+      "synchronizesAndDeletesPositionsAndGrades"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.grade.model.SaveGradeRequest": "851e3733d81dd7185b2fd302359b11a6d95fb7e6383bf12805896fd43d37bd26",
+      "cn.smallstrides.feign.spring.maycur.organization.grade.model.GradeInput": "7bc75d54e19719e4c0831d67d2af3e916deb3e71ecb4ff623d9285f9b9ce1921",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/queryClassPosition.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 14,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 16,
+    "tests": [
+      "queriesPositionsAndGradesWithUpdateBounds"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.grade.model.GradeQueryRequest": "aab41c31ff01d2477e5c7a5800b01226a356b3e815df051462eee10368ce4e53",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.grade.model.GradeRecord": "2433e68466341087ff2b426f477cd8dec034066f21f53a8e8991e4b80d5fb2e5",
+      "cn.smallstrides.feign.spring.maycur.organization.grade.model.GradePage": "8e780fe4f1e49dbd0389e0fa1234ab43a85037da91861516cdbca1a89bf694bd"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.grade.GradeApi",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteLevel.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 0,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 4,
+    "tests": [
+      "synchronizesAndDeletesPositionsAndGrades"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.role.RoleApi",
+    "source": "https://openapi-ng.maycur.com/org/role/roleQuerey.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 2,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 8,
+    "tests": [
+      "queriesRolesAndNestedAssignments"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.role.model.RoleRecord": "416673b1dad28e86a0c46adb51809e57e0c1fc30c21d6d90b2126c01c8d706c0",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.role.RoleApi",
+    "source": "https://openapi-ng.maycur.com/org/role/queryRoleAssignment.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 16,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 23,
+    "tests": [
+      "queriesRolesAndNestedAssignments"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.role.model.RoleAssignmentRequest": "d291f18407bfb15f40accc2a34c764841c7b99179a3a0aa818597a0d97848df8",
+      "cn.smallstrides.feign.spring.maycur.organization.role.model.RoleAssignmentPage": "9cebaa34479519472dbaac84ae1e06d630210eff98fb235c000c06c5ec7f877c",
+      "cn.smallstrides.feign.spring.maycur.organization.role.model.RoleAssignmentData": "b7af608f62aa7410f0fb3d5b90acc2bdece6da45eab52322af0e2a8b71496b8f",
+      "cn.smallstrides.feign.spring.maycur.organization.role.model.RoleAssignment": "9d0a0d658f9388daa80e8d697ef015048d3069072834c2ef78b9e6a3ed4c0dcd",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 32,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 48,
+    "tests": [
+      "synchronizesEmployeesWithCompleteNestedFields"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.SaveEmployeeRequest": "c1d6d091c9e9a894ae3f767f5ffc8df0d83853ddba6560e7f8cc2eab9403c36e",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDepartment": "28c18488816c8c1c8a68091315d51e28e6ff71edc991f29e64bf970a764f7a7d",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeResidence": "2867febd14995a545bbae5a6e3259f6be239b92a223939d176ddc6d946ef2a5b",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentityDocument": "fee6154e7ec2a3f2c3f94d774bfca718f4a6a51b82c6442c5416864cebcbdfe6",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeEnglishName": "f1c2840cbba3be62aa6742b8f79f339c5077882a5d5995a43c3ce5714ddba1e7",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi": "1e3f710f1e4f44f92c6e38911d20dcfa8331e96a4a740bd0624eb746a1de5d37",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee-part.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 32,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 44,
+    "tests": [
+      "synchronizesPartialAndDingTalkRecords"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.UpdateEmployeeRequest": "0880cf870cf1d91de70a76f021421f956ef35888ef3cdb787b1c32dddc0e0672",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDepartment": "28c18488816c8c1c8a68091315d51e28e6ff71edc991f29e64bf970a764f7a7d",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeResidence": "2867febd14995a545bbae5a6e3259f6be239b92a223939d176ddc6d946ef2a5b",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentityDocument": "fee6154e7ec2a3f2c3f94d774bfca718f4a6a51b82c6442c5416864cebcbdfe6",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeEnglishName": "f1c2840cbba3be62aa6742b8f79f339c5077882a5d5995a43c3ce5714ddba1e7",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi": "1e3f710f1e4f44f92c6e38911d20dcfa8331e96a4a740bd0624eb746a1de5d37",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/batchSaveEmployee-dingtalk.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 21,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 26,
+    "tests": [
+      "synchronizesPartialAndDingTalkRecords"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.DingTalkEmployeeRequest": "6394f59b5e9a8569d06ce0af7fecd4c62221775b8a00ca42bc80625fca28b7ad",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeResidence": "2867febd14995a545bbae5a6e3259f6be239b92a223939d176ddc6d946ef2a5b",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentityDocument": "fee6154e7ec2a3f2c3f94d774bfca718f4a6a51b82c6442c5416864cebcbdfe6",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeEnglishName": "f1c2840cbba3be62aa6742b8f79f339c5077882a5d5995a43c3ce5714ddba1e7",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi": "1e3f710f1e4f44f92c6e38911d20dcfa8331e96a4a740bd0624eb746a1de5d37",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/batchDeleteEmployee.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 2,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "resignsEmployeesByIdentifierArray"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi": "1e3f710f1e4f44f92c6e38911d20dcfa8331e96a4a740bd0624eb746a1de5d37",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentifier": "c634ac2d9471b0eacf695c67655aa039418cc88c4773d1c1081762229d2e7ea5",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/employeeDetails.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 81,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 102,
+    "tests": [
+      "decodesDetailedAccountsAndBothDocumentShapes"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDetailsRequest": "953a9d5d392ae0043db14bfd8abedf7e4f839d21e885e028dc34e1e1d8a12695",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDetail": "2297983f186b272f56503a1450ef43de548751768809b653d327a9ed0769c53e",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDepartment": "28c18488816c8c1c8a68091315d51e28e6ff71edc991f29e64bf970a764f7a7d",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeResidence": "2867febd14995a545bbae5a6e3259f6be239b92a223939d176ddc6d946ef2a5b",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentityDocument": "fee6154e7ec2a3f2c3f94d774bfca718f4a6a51b82c6442c5416864cebcbdfe6",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeEnglishName": "f1c2840cbba3be62aa6742b8f79f339c5077882a5d5995a43c3ce5714ddba1e7",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeAccount": "11ab2aca6aa6180714ff5e60d53050f82019bfc132e839105532b3161a4acab8",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/employeeListQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 8,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 19,
+    "tests": [
+      "queriesLegacyEmployeePage"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeListRequest": "3548248dcbb54118ba6a69008c204394033845a854ec92ab7b2d2b35038e6b17",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeSummary": "ef8c05797f6171f955cd9f2566d070ab4407163429b3766190a9d01bf0c2b44b",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeePage": "ce888048474ab574a35baa3c6f420ea9c2dd2041175de380da5ddaba8e7caf72"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/employeeListQueryV2.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 12,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 29,
+    "tests": [
+      "queriesV2EmployeeUpdateTimestamps"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeListV2Request": "714bb45c3482647e8cd39b24ec30231bc63b14c359ad9b8290c02bbdcecd610b",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeV2Page": "c4e7886a76407ba0aec73679e1850f1c6fc690196c68b59327115085bacce142",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeSummary": "ef8c05797f6171f955cd9f2566d070ab4407163429b3766190a9d01bf0c2b44b",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/queryEmployeesByDepartmentCode.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 8,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 15,
+    "tests": [
+      "queriesEmployeesInDepartmentTree"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeesByDepartmentRequest": "cd0d884863a54f681a171a6c1a314fda4c5b123cb46d1c33193b35a7181719d6",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.DepartmentEmployeePage": "29d20890688da51570f747a1d38a53faea98ea38eaf41c165c4ac40ef52577a3",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.DepartmentEmployee": "417059427bfcdda733d987c33755b79a06bc7548d0f74a6bed937a7db03fcfdd",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/queryDepartmentByemployeeId.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 8,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 27,
+    "tests": [
+      "queriesEmployeeDepartmentDetails"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdentifier": "c634ac2d9471b0eacf695c67655aa039418cc88c4773d1c1081762229d2e7ea5",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDepartmentDetail": "1486e0613075267a1d9d27ee63213bdd9258e0a0b0a4b0399e6e99997880c3fb",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi": "1e3f710f1e4f44f92c6e38911d20dcfa8331e96a4a740bd0624eb746a1de5d37",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/removeEmployeesFromDepartment.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 4,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 16,
+    "tests": [
+      "changesEmployeeDepartmentMemberships"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.ChangeEmployeeDepartmentsRequest": "d2e885a42e820dc9a94711ac542ec8c89aaae44c6c39001680174795b1d22d42",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeDepartmentChange": "68ef98a57124924f68d79860777ee7b9b99f838d201a4807b54551e8dac77771",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchResult": "69a81c9e5d61e01db6b9d555c6f514fdf6879b59a6e939fd589e469492bb021d",
+      "cn.smallstrides.feign.spring.maycur.MaycurBatchError": "4b90a0d411db04c823560258b75d909e00aefb20618cd3f1a91b8c7a58cdd21c"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/employeeIdMapDingtalk.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 3,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "mapsDingTalkAndEmployeeIds"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdMappingRequest": "59e911ec276e5558059dee4636fa6d7f15f92712c18f042ecd9ea4ac15a10dc8",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.EmployeeIdMapping": "15da834cd9e654ab1cfea74ef28cb1d7c5d8fef8176fba3784d46f11cd76f715",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.organization.employee.EmployeeApi",
+    "source": "https://openapi-ng.maycur.com/org/employee/authorizeWhenDimissing.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 7,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 12,
+    "tests": [
+      "authorizesResignationDelegation"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.ResignationDelegationRequest": "24e3266d90319b8c59ec2b2b18e3e8d2dd0f33c74a1dc89e865490e3654a61e7",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.DelegationEmployee": "e610089a6c50495c4908447f7e91bda2582c128b0eb4cd018b1f1ddcf915ff21",
+      "cn.smallstrides.feign.spring.maycur.organization.employee.model.ResignationDelegationResult": "a54db844dc292ab722fdc5933b9da50d07094465f31caa73e14ae77de018ea31",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityListQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 28,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 41,
+    "tests": [
+      "listsLegalEntitiesWithUpdateBounds"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityQueryRequest": "9ad56036e72aa0b73527da120d6b563f3fabb243939041732e166c2facf09a78",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityRecord": "1855c36ad7c85eddc79390988354bbbe5db7821ab4eb84cbc31dc6ae68fb40d3",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.VisibilitySubject": "4aa8a5b563c356dfceb09557ff8716847199aeed858471fe6f64056a91b111ca",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityCompany": "69f0d23f24c7205103a68169c344e3d04b7277d4771c12181b4cbf97af940691",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityImport.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 27,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 31,
+    "tests": [
+      "importsLegalEntityArray"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityInput": "aa94c2b121ba9e65b4c2e266ea5fc07102310eb9af09237c6a729a3e52fa79bf",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.VisibilitySubject": "4aa8a5b563c356dfceb09557ff8716847199aeed858471fe6f64056a91b111ca",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityCompanyInput": "f4d773cc3527555eb1dea835386809c61eee2b5c67fe3dddfb908553fd93ab2b",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi": "19d206aee1aa56335defd240500663b06c82df07aa2887e67d645b344ba9b531"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityBatchDel.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 6,
+    "tests": [
+      "deletesOnlyRequestedLegalEntities",
+      "retainsLegalEntityWriteFailures"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.DeleteLegalEntitiesRequest": "e0309133e943e73375a46f152315f9c09266527d0c7fb5595a8b879456c7a9fc",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuxiliaryImport.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 11,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 17,
+    "tests": [
+      "importsAuxiliaryCompanyTitles"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.SaveLegalEntityAuxiliariesRequest": "bdbc8ece31aa86aab91fdfb6973f8b3d0f2c2fb5f4c0283d82fe3f2048555aee",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityAuxiliary": "717304b5bce52fe3dcbb3d17fcab920655113e05bea58ea6351cd486df11048e",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi": "19d206aee1aa56335defd240500663b06c82df07aa2887e67d645b344ba9b531"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthImport.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 9,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 9,
+    "tests": [
+      "addsAndDeletesVisibilitySubjects"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.AddLegalEntityVisibilityRequest": "b89a9813abe6678a04db94707adc8516a9707216a2d88616613fdb14a6876656",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.VisibilitySubject": "4aa8a5b563c356dfceb09557ff8716847199aeed858471fe6f64056a91b111ca",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthScopeBatchDel.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 4,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 8,
+    "tests": [
+      "addsAndDeletesVisibilitySubjects"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.DeleteLegalEntityVisibilityRequest": "22d9e7703e5fd4656c2ebac901211e7b50fa4334ec0936ab90cc6f13836fad32",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.VisibilitySubject": "4aa8a5b563c356dfceb09557ff8716847199aeed858471fe6f64056a91b111ca",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityAuthScopeSearch.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 13,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 39,
+    "tests": [
+      "queriesPaginatedVisibility"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityVisibilityRequest": "755a4f3ecab7eb40cd698b8f61ce38a9b42b1b3b860f043eea786460c31caf1f",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityVisibilityPage": "02e6fc6d475a4664c06837b1e79afd75ad6f435c8bfe9d9645d57dac5d84a798",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityVisibilitySubject": "1f3216b930340407bfb2632db3523de981f1a4edafd19598873cd0bf503db9e8",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi",
+    "source": "https://openapi-ng.maycur.com/legal-entity/legalEntityDefaultPaymentAccount.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 32,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 44,
+    "tests": [
+      "queriesDefaultPaymentAccountsWithoutDroppingUnknownSchemas"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.legalentity.LegalEntityApi": "19d206aee1aa56335defd240500663b06c82df07aa2887e67d645b344ba9b531",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.LegalEntityPaymentAccount": "d363851758166754472d8604140bcf24ae9dad15cc32254d415a8a14f18cfd5e",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.DefaultPaymentAccount": "3a4bae5c0f094f4aa0355b09ab15f6319d65dca8a28268986ac60eedbe5a2f51",
+      "cn.smallstrides.feign.spring.maycur.legalentity.model.PaymentAccountCompany": "c18ab032330c69d8f3aedf128687891ed09f7ff113ece75694b227024757c0af",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.exchangerate.ExchangeRateApi",
+    "source": "https://openapi-ng.maycur.com/exchangerate/BatchUploadSystemExchangeRate.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 9,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 12,
+    "tests": [
+      "preservesRateImportErrorsInsideAck"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.RateInput": "d7f12b05175a2f2c0b589916e08c43a30fa51bad605b189dd98724874263a472",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.RateSaveRequest": "91529ba96f1b5912bd3a563d7a0325c211e8acfe1490c4e794a400beca541bdb",
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.RateSaveFailure": "f78a2944e2d1eb806da9c8e43fd46d1311130b97e8805e7c003854e66bdf3c96"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.exchangerate.ExchangeRateApi",
+    "source": "https://openapi-ng.maycur.com/exchangerate/ExchangeRateFind.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 14,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 15,
+    "tests": [
+      "queriesRatesWithoutDecimalPrecisionLoss"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.RateQuery": "a13612fe0b6a7a770de00287f334d16dc50c508cf3405fbab8aaaff403a0d202",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.ExchangeRate": "c2b7f1983fb4e4ad837ba53450fef2fea37eb554c9916918379f6d06bc3babb6",
+      "cn.smallstrides.feign.spring.maycur.exchangerate.model.RateQueryRequest": "7ba39ea88fea90df249717f51620e17c22498e8b3ee17b50c3936a4e304a1a60"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.location.LocationApi",
+    "source": "https://openapi-ng.maycur.com/location/placeFullCodeQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 3,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 10,
+    "tests": [
+      "queriesLocationHierarchiesWithArrayBody"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.location.model.PlaceHierarchy": "bf506725682d2e1d9b57afa0fad6ebc898ab2c72ba94c2baace6eee460f6ef04",
+      "cn.smallstrides.feign.spring.maycur.location.LocationApi": "c8695093d20eaa8e1f89ce1d09833aab2c13fca1ca76575ffcd8073dbdb0c23a",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.tax.TaxManagementApi",
+    "source": "https://openapi-ng.maycur.com/tax-management/batchSync.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 19,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 20,
+    "tests": [
+      "synchronizesTaxHierarchyWithoutRequiringSuccessFlag",
+      "retainsTaxNodeValidationErrors"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxSyncRequest": "ffefcd25f81a32b7303dcbbfa9bbbf3c13da5329f0457b945adce649304a9392",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxAuthorityInput": "34c113484d3f09d8a9da52d558c250e195415f6aa8a5339cb80290a88b7fb75f",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxTypeInput": "e995698343ded46bae28522c4f87cd3ca5dc8ecf1f1f78987af2ad6081c797f5",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxRate": "975bb96116aa963fd5b659322edb59ebf11509bf9debae1e8a3f9cae2527d3ad",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxSyncResult": "e064a496a35a08c9f4faae49530366b2b9b4b84714e3f90b1b4e394d1ddde8bb"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.tax.TaxManagementApi",
+    "source": "https://openapi-ng.maycur.com/tax-management/query.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 31,
+    "tests": [
+      "queriesTypedTaxRows"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxQueryRequest": "68167145cbd1803e55ef90470d1b2ce6fc9f6368d308b5b5847be8e1d8affec8",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxPage": "65718716e6ee041fbe688ee311b87f427ac09e70f9641863271eda6c97aa433e",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxQueryRow": "177366d620f9829880c83bd2907bb207360bb7853fb779942a79ed52e619ba74",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxRate": "975bb96116aa963fd5b659322edb59ebf11509bf9debae1e8a3f9cae2527d3ad",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxType": "0b15d087ba66d92726a74272f483bafe0682ed14aa74404a71f970f5e85df848",
+      "cn.smallstrides.feign.spring.maycur.tax.model.TaxAuthority": "8dc2bf23732ddea0b4666ca3351aede99ab92a5d739264b09727b9c3cd6f3f71"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "source": "https://openapi-ng.maycur.com/cost/CostDimGroupQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 18,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 24,
+    "tests": [
+      "queriesIncrementalDimensionGroups"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionQueryRequest": "002eb3940b6667bcc526a6ce5073a163b81bfb064ead464fe2cb8832812baa50",
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionPage": "65dda01dc1922f679aba7b0c696a132a5ccf78dfa277dbca366a288831c07774",
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionGroup": "f8e33e0f64d4ff8fd8e6352f773380d69c72839e2d6275cec4434d679a363207",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "source": "https://openapi-ng.maycur.com/cost/CostDimGroupDetail.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 24,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 31,
+    "tests": [
+      "queriesNestedDimensionOptions"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionDetailRequest": "673f1d3794ddab83d41654ba91eaee575beb393347a6623bd1a66f7154b88871",
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionDetail": "7d570e328b41e46908678169591531f7fddf21dc875134f44f3f7988211af0a8",
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionOption": "f86e2d5e607d8535edced3505c8f31d63b572be2b325a61afd0d7296ccd0fcc9",
+      "cn.smallstrides.feign.spring.maycur.cost.model.DimensionPlace": "360263de4a7603ff44db97bfb3cfe38e11b7ffe8807855d26790d0752648b55d",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "source": "https://openapi-ng.maycur.com/cost/CostHolidayQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 11,
+    "tests": [
+      "queriesHolidayCalendars"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.cost.model.HolidayQueryRequest": "a8d54a1939a6e98d8d7f33f9cd0ecd101d94269fd12b285dd9019a17ebb3227e",
+      "cn.smallstrides.feign.spring.maycur.cost.model.HolidayCalendar": "f45cebdc1964b882fc817d204f1d476e4d6007bc0a295bc6f1b36e69971c3bc6",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.cost.CostApi",
+    "source": "https://openapi-ng.maycur.com/cost/ExpenseRuleQuery.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 18,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 32,
+    "tests": [
+      "queriesCostRulesWithNestedResults"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleQuery": "2dcb29e635567b692fd0073c85f2541673a92d12571034c426ce02f4d5290559",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleCity": "e0925f4b6ef24155d7fc6f360cb17759336f364cba8bbefea5091fbfe63023ad",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleDate": "1642d3ba3da132bfca7244b8044fe17216b777684ef968791236aa7ce3e02e75",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleResult": "41c4c393cac67449c81f86a91de58972bdde965224777ea47f90cd56830b81ad",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleAmount": "046919cbfa6a3487df2370ec04c0f23f279d19e553a0debcd9a4c878170fc584",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostRuleRequest": "75c845c513e98247c5ddbf47ac2d47bcc8e40f33ce968421b73b8bc9aed63f7e",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.cost.model.CostEmployee": "d6f2846b67ae13ab1a602d40449328c6d30e459b92fb33353ca9d670efa5d492"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.credit.CreditApi",
+    "source": "https://openapi-ng.maycur.com/credit/creditAdjust.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 12,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 28,
+    "tests": [
+      "adjustsCreditWithoutRequiringSuccessFlag",
+      "retainsCreditAdjustmentFailureDtos"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditAdjustment": "1e98d6e43d4a67bc9dd39826cc820c9707b73f0afdb4f2d0364b6d356b0f30dc",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditAdjustmentRequest": "79ae2250dca4af85071b0137a07ab0dec09a93e95199cf8176aca4c1abbbfea8",
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditAdjustmentError": "4968c4091dc9d0f37728d8ec3303ac5a1966b620353b061dcc5cd412e5ae3aa2"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.credit.CreditApi",
+    "source": "https://openapi-ng.maycur.com/credit/employeeCreditDetail.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 13,
+    "source_field_rows_outside_operation": 7,
+    "example_paths_bound": 19,
+    "tests": [
+      "queriesCreditDetails"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditDetailRequest": "e5352f8ee8929846129813803a4148bef8e90eab8fe3a95d7201c4e8b1945e59",
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditQueryTime": "c4ddfe43f982a9db72ec8415b152d965c1a40052116326cd9b2f44ff0dba1081",
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditDetail": "ec47978c39d9782abb4a2295e1ffefab2585ea87f4e5e6066722ec81bfb9f4c1",
+      "cn.smallstrides.feign.spring.maycur.credit.model.CreditAdjustmentDetail": "a596e7a6ed132cd1793bf04e4e38a9ca2d14ce9e909a6943c970617a55c554b2",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "source": "https://openapi-ng.maycur.com/account/accountImport.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 35,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 44,
+    "tests": [
+      "retainsEnterpriseAccountImportRowFailures"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.account.model.EnterpriseAccountInput": "f5be1babf05ca2e4bf70b2d6370a4fa56ad6a5c17cb83ba47d16439f683125c7",
+      "cn.smallstrides.feign.spring.maycur.account.model.EnterpriseAccountImportResult": "8c627d44c3550f3b028a6d042410e05e7dd5ebb5628d936189cb258daa8b14c0",
+      "cn.smallstrides.feign.spring.maycur.account.AccountApi": "0cd96bb49f4108da7e431a057ab2eec7ff416515230ead9cc4710987071d6438",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "source": "https://openapi-ng.maycur.com/account/enterpriseAccountList.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 21,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 27,
+    "tests": [
+      "listsEnterpriseAccounts"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.account.model.EnterpriseAccountQueryRequest": "9dc1b5ec9fffaa040447a2ac71cf340661cb7de94583bcd4ea090f5248d391a3",
+      "cn.smallstrides.feign.spring.maycur.account.model.EnterpriseAccount": "94fdf7a7694f0168f28251c8e3ddb96f7022ce07a2f85559bff02e8dbc4ec252",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "source": "https://openapi-ng.maycur.com/account/personAccount/batchImportAccount.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 56,
+    "source_field_rows_outside_operation": 13,
+    "example_paths_bound": 32,
+    "tests": [
+      "importsPersonalAccountsWithExactWireNames"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountImportRequest": "aae7361d7289e3cf7ecdc3b29840726b8586fa0c67da9ce8add693072282f955",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountInput": "f501dc31374eaa43480b6be175000deb7fe4e1019f8418c4077395ea97010c75",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountImportResult": "04dc1bd8e6bddc03d6868d0180f77a5b281caf383b255516898cd79c784a3dec",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountFailure": "bd32323d768cbc53b73658bd44837c0b331fc56786c2696f0906d6de839bfe50",
+      "cn.smallstrides.feign.spring.maycur.account.AccountApi": "0cd96bb49f4108da7e431a057ab2eec7ff416515230ead9cc4710987071d6438",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.account.AccountApi",
+    "source": "https://openapi-ng.maycur.com/account/personAccount/deleteEmployeeAccount.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 5,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 15,
+    "tests": [
+      "deletesExplicitPersonalAccounts",
+      "retainsPersonalDeletionErrorIndexes"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.account.model.DeletePersonalAccountsRequest": "14620ecad598f5bc648f1c7028918b20efaa07f70be503d3874959bc0401f8c6",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountIdentity": "28ed550db441b589f4e94a4ad25f0887522434f6d0d9d822d67053d84fec724d",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountDeleteResult": "be63be65063997514024915e3a86583fa689cf1c3cde5645b193442270552ee6",
+      "cn.smallstrides.feign.spring.maycur.account.model.PersonalAccountDeleteError": "3555f30c4e9de5cc903ddcdc5942c7c2db502c8bea22cec3c8815324e1c3a46e"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "source": "https://openapi-ng.maycur.com/accountbook/accountBookExpenseSearch.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 64,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 99,
+    "tests": [
+      "queriesExpenseLedgersWithLinkedTaxSchemas"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.ExpenseBookRequest": "bbbb7798a94df4c492c871fc52083694b122b50434f6be8751c82fff06a64ff3",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.ExpenseBookPage": "1ba4512c12517b89ab2e5c27b787c4497bbc29dd90d780826a2e7c1c536692ec",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.ExpenseBookRecord": "35aee4d58832f8ba591959f6e71176acb88541726c78538d85752138a6e0c4b9",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerAmount": "3f3bca4dd642adc82f913d0c872058e485afb7bf1de8cac4ac46ae389d16013b",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerTag": "0bf38bf8f0072b5782a6f57b5d4c9e5d9fccc995e6c197e2f013e49e8ab4413a",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerDateRange": "b9b29653e484d6cc0ab84d2926caa513d1550b2d4f45ed2fa44211d4cf3e3707",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerDate": "b9747054e7dec10442b0ac4d6856c98317fd2ff3030e7036c8fe754bfb649f0c",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerCoverUser": "37fd865188bf93f92b339102ccef5a2e63f4182e5d952b48978e65703fb2c6c1",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerWithholdingTax": "4904b49f2f8f3d5a343ac7b0bb32535f8fb920ced660ba1477c40523b2972ba6",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8",
+      "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi": "641e2d8d1a7d15221f58a18341fb1496c84ffc3c524e56ed3b031880536bef93"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "source": "https://openapi-ng.maycur.com/accountbook/depositBookSearch.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 69,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 96,
+    "tests": [
+      "queriesDepositLedgersWithCustomSearches"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositBookRequest": "36e2d20824977887e0b846e91d44c665ca48f27276264f8ab76c9dcdac690b0e",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositBookSearch": "efc5d4fa20375379f41c9a00d5d85ca50ddfe345e921aaba5332244b1f694a38",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositBookPage": "11ebc8aa9e1be12524c50ed070b0814c2c622023c50115ef35e36370426ed226",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositBookRecord": "bc467251293a8091182c9fdbf6b42401a5a8ddca8781e5075b1d486cef57b3eb",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerAmount": "3f3bca4dd642adc82f913d0c872058e485afb7bf1de8cac4ac46ae389d16013b",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.LedgerAttachment": "8ecd355ae61eefe007354b0f1bb40984297ecae47a8c99f3b288abfd442d5298",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  },
+  {
+    "api": "cn.smallstrides.feign.spring.maycur.accountbook.AccountBookApi",
+    "source": "https://openapi-ng.maycur.com/accountbook/depositBookExternalVoucherUpdate.html",
+    "status": "verified_local_contract",
+    "source_field_rows_bound": 10,
+    "source_field_rows_outside_operation": 0,
+    "example_paths_bound": 18,
+    "tests": [
+      "updatesDepositVouchersWithIndependentOutcomes"
+    ],
+    "code_sha256": {
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositVoucherRequest": "a43b1500ceea2d846babae5a66b1d5cafea86032140daba7839dc338eccc8e21",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositVoucherItem": "244e8400acc9a6192486d8645e697b3df18cd0deed40998f3b147984aee3bd9e",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositVoucherResult": "706098d2667da72be19a8782f4b6df27e8cd695305319119942b28d95dcdc3c7",
+      "cn.smallstrides.feign.spring.maycur.accountbook.model.DepositVoucherSuccess": "58c9f27288521bae3f6328111d101815b378022258c58b6efec06f772c59e926",
+      "cn.smallstrides.feign.spring.maycur.MaycurResponse": "4950dffce62f15aeb761d8b6863a37c8c139e5a9bc82abad683a5eaa89a85ce8"
+    },
+    "live_verification": "not_run"
+  }
+]

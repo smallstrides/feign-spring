@@ -1,0 +1,20 @@
+{
+  "entry": "https://openapi-ng.maycur.com/",
+  "captured_at": "2026-12-11T04:15:15Z",
+  "pages_discovered": 571,
+  "pages_fetched": 560,
+  "fetch_failures": 11,
+  "operation_candidates": 356,
+  "method_resolved": 353,
+  "field_rows": 9708,
+  "tables": 1538,
+  "issues_by_kind": {
+    "unclassified_table": 121,
+    "endpoint_mentions_without_definition": 2,
+    "fetch_failed": 11,
+    "method_unresolved": 5
+  },
+  "code_operations": 70,
+  "contract_verified_operations": 67,
+  "catalog_status": "initial_machine_census_requires_review"
+}

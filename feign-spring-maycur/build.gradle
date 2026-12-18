@@ -1,0 +1,16 @@
+plugins {
+    id 'java-library'
+}
+
+description = 'Maycur enterprise authentication and reimbursement import integration'
+
+dependencies {
+    api project(':feign-spring')
+    api("io.github.openfeign:feign-slf4j:${feignVersion}") {
+        exclude group: 'org.slf4j', module: 'slf4j-api'
+    }
+    api 'org.slf4j:slf4j-api:1.7.36'
+    testImplementation 'ch.qos.logback:logback-classic:1.2.12'
+    api platform("com.fasterxml.jackson:jackson-bom:${jacksonVersion}")
+    api 'com.fasterxml.jackson.core:jackson-databind'
+}

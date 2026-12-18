@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "request_wrapper_vs_flat_example",
+    "page": "https://openapi-ng.maycur.com/sign/smartSignQuery.html",
+    "field": "https://openapi-ng.maycur.com/sign/smartSignQuery.html#table-1:row-1",
+    "example": "https://openapi-ng.maycur.com/sign/smartSignQuery.html#example-1",
+    "sample_keys": [
+      "completeEndTime",
+      "completeStartTime",
+      "length",
+      "start"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "decided_at": "2026-12-11",
+  "inbound_callbacks": {
+    "status": "outside_library_scope_by_user_decision",
+    "implementation": "Only outbound calls to Maycur. Do not implement callback servers, callback payload DTOs or callback verification/decryption tools.",
+    "inventory": "Keep inbound source rows visible as explicitly excluded, never implemented."
+  },
+  "authentication": {
+    "enterprise": "Existing isolated enterprise context.",
+    "platform": "Separate properties, base URL, login proxy, strategy and token cache."
+  },
+  "todo_messages": {
+    "status": "excluded_by_user",
+    "implementation": "Todo 2.0 and 3.0 APIs, dedicated authentication, models and tests removed at user request.",
+    "inventory": "Keep original documentation sources and fields for traceability; do not count these operations as implemented."
+  }
+}

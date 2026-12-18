@@ -1,0 +1,11 @@
+[
+  {
+    "source_url": "https://openapi-ng.maycur.com/accountbook/corpUnsettledVerifyItemSearch.html",
+    "method": "POST",
+    "path": "/api/openapi/corp-unsettled/verify/items",
+    "status": "authentication_contract_requires_confirmation",
+    "issue": "Endpoint prose says entToken while the global call guide specifies tokenId and entCode. The endpoint does not define how entToken maps to the existing login credentials.",
+    "implementation": "Not emitted as a working API yet; no additional authentication strategy or guessed token header.",
+    "affects_other_operations": false
+  }
+]

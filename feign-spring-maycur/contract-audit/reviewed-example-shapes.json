@@ -1,0 +1,312 @@
+[
+  {
+    "id": "https://openapi-ng.maycur.com/org/employee/employeeDetails.html#example-2",
+    "page": "https://openapi-ng.maycur.com/org/employee/employeeDetails.html",
+    "status": "parsed",
+    "role": "response",
+    "shape": {
+      "": [
+        "object"
+      ],
+      "code": [
+        "string"
+      ],
+      "message": [
+        "string"
+      ],
+      "data": [
+        "array"
+      ],
+      "data[]": [
+        "object"
+      ],
+      "data[].employeeId": [
+        "string"
+      ],
+      "data[].employeeName": [
+        "string"
+      ],
+      "data[].i18nName": [
+        "object"
+      ],
+      "data[].i18nName.zh": [
+        "string"
+      ],
+      "data[].i18nName.en": [
+        "string"
+      ],
+      "data[].i18nName.ja": [
+        "string"
+      ],
+      "data[].i18nName.zh-TW": [
+        "string"
+      ],
+      "data[].i18nName.ko": [
+        "string"
+      ],
+      "data[].i18nName.fr": [
+        "string"
+      ],
+      "data[].i18nName.es": [
+        "string"
+      ],
+      "data[].i18nName.pt": [
+        "string"
+      ],
+      "data[].i18nName.vi": [
+        "string"
+      ],
+      "data[].i18nName.th": [
+        "string"
+      ],
+      "data[].i18nName.id": [
+        "string"
+      ],
+      "data[].i18nName.ru": [
+        "string"
+      ],
+      "data[].i18nName.hu": [
+        "string"
+      ],
+      "data[].i18nName.et": [
+        "string"
+      ],
+      "data[].employeeNickName": [
+        "string"
+      ],
+      "data[].email": [
+        "string"
+      ],
+      "data[].phoneNo": [
+        "string"
+      ],
+      "data[].roleNames": [
+        "array"
+      ],
+      "data[].roleNames[]": [
+        "string"
+      ],
+      "data[].departments": [
+        "array"
+      ],
+      "data[].departments[]": [
+        "object"
+      ],
+      "data[].departments[].businessCode": [
+        "string"
+      ],
+      "data[].departments[].positionBizCode": [
+        "string"
+      ],
+      "data[].departments[].supervisorEmployeeId": [
+        "string"
+      ],
+      "data[].departments[].defaultDepartment": [
+        "boolean"
+      ],
+      "data[].residences": [
+        "array"
+      ],
+      "data[].residences[]": [
+        "object"
+      ],
+      "data[].residences[].placeCode": [
+        "string"
+      ],
+      "data[].residences[].includeChildPlace": [
+        "boolean"
+      ],
+      "data[].customObject": [
+        "object"
+      ],
+      "data[].status": [
+        "string"
+      ],
+      "data[].hireDate": [
+        "string"
+      ],
+      "data[].defaultLegalEntityBizCode": [
+        "string"
+      ],
+      "data[].classPositionBizCode": [
+        "string"
+      ],
+      "data[].idInfo": [
+        "object"
+      ],
+      "data[].idInfo.idType": [
+        "string"
+      ],
+      "data[].idInfo.idNumber": [
+        "string"
+      ],
+      "data[].enName": [
+        "object"
+      ],
+      "data[].enName.firstName": [
+        "string"
+      ],
+      "data[].enName.middleName": [
+        "string"
+      ],
+      "data[].enName.lastName": [
+        "string"
+      ],
+      "data[].gender": [
+        "string"
+      ],
+      "data[].accounts": [
+        "array"
+      ],
+      "data[].accounts[]": [
+        "object"
+      ],
+      "data[].accounts[].bankAcctName": [
+        "string"
+      ],
+      "data[].accounts[].bankAcctNumber": [
+        "string"
+      ],
+      "data[].accounts[].paymentType": [
+        "string"
+      ],
+      "data[].accounts[].accountType": [
+        "string"
+      ],
+      "data[].accounts[].bankCountry": [
+        "string"
+      ],
+      "data[].accounts[].bankName": [
+        "string"
+      ],
+      "data[].accounts[].bankLocation": [
+        "string"
+      ],
+      "data[].accounts[].bankBranchNo": [
+        "string"
+      ],
+      "data[].accounts[].bankBranchName": [
+        "string"
+      ],
+      "data[].accounts[].certificationTypeName": [
+        "string"
+      ],
+      "data[].accounts[].identification": [
+        "string"
+      ],
+      "data[].accounts[].defaultAccount": [
+        "boolean"
+      ],
+      "data[].accounts[].acceptCcyDetail": [
+        "array"
+      ],
+      "data[].accounts[].acceptCcyDetail[]": [
+        "string"
+      ],
+      "data[].accounts[].remark": [
+        "string"
+      ],
+      "data[].accounts[].abroadBankCodeEN": [
+        "null"
+      ],
+      "data[].accounts[].ifsc": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankNumber": [
+        "null"
+      ],
+      "data[].accounts[].bsb": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankBranchNo": [
+        "null"
+      ],
+      "data[].accounts[].payeeDutyParagraph": [
+        "null"
+      ],
+      "data[].accounts[].cbu": [
+        "null"
+      ],
+      "data[].accounts[].businessStructureOfBeneficiaryCompany": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankCode": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankAddress": [
+        "null"
+      ],
+      "data[].accounts[].abroadPayeeAddress": [
+        "null"
+      ],
+      "data[].accounts[].edrpou": [
+        "null"
+      ],
+      "data[].accounts[].bankCode": [
+        "null"
+      ],
+      "data[].accounts[].bankId": [
+        "null"
+      ],
+      "data[].accounts[].cuit": [
+        "null"
+      ],
+      "data[].accounts[].abroadPayeeAccountType": [
+        "null"
+      ],
+      "data[].accounts[].dniPassport": [
+        "null"
+      ],
+      "data[].accounts[].iban": [
+        "null"
+      ],
+      "data[].accounts[].customBranchFlag": [
+        "null"
+      ],
+      "data[].accounts[].routingNumber": [
+        "null"
+      ],
+      "data[].accounts[].branchTransitNumber": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankBizCode": [
+        "null"
+      ],
+      "data[].accounts[].abroadPayeeType": [
+        "null"
+      ],
+      "data[].accounts[].abroadBankBranchCode": [
+        "null"
+      ],
+      "data[].accounts[].swiftCode": [
+        "null"
+      ],
+      "data[].accounts[].paymentTypeBizCode": [
+        "null"
+      ],
+      "data[].accounts[].paymentPurposeCode": [
+        "null"
+      ],
+      "data[].accounts[].rnn": [
+        "null"
+      ],
+      "data[].accounts[].cci": [
+        "null"
+      ],
+      "data[].accounts[].bankIdentificationNumber": [
+        "null"
+      ],
+      "data[].accounts[].dutyParagraph": [
+        "null"
+      ],
+      "data[].accounts[].payeePhoneNumber": [
+        "null"
+      ],
+      "success": [
+        "boolean"
+      ]
+    },
+    "source_sha256": "4cfc7637eda9192c462bf5d30040353dede89cca1b52dddfd7983af5c50d3766",
+    "review_note": "Removed only full-line // comments and trailing commas before closing containers. Original non-strict source remains unchanged; no keys or values were renamed."
+  }
+]

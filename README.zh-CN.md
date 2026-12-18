@@ -16,6 +16,7 @@
 | feign-spring-aliyun | ACS3 签名、日志、ECS DescribeRegions | 库、源码、Javadoc |
 | feign-spring-demo | 同进程本地 HTTP 调用示例 | 普通 JAR，通过 IDE 启动 |
 | feign-spring-aliyun-demo | 阿里云 HTTP 示例与真实调用入口 | Spring Boot 可执行 JAR |
+| feign-spring-maycur | 每刻接口认证与报销单导入 | Java 类库 |
 
 空的 aliyun-market 原型不纳入构建。安全组接口仍为实验性占位代码，不属于承诺支持的接口。
 
@@ -142,3 +143,5 @@ JaCoCo 报告位于两个库各自的 `build/reports/jacoco/test/`，不设置�
 本文件是唯一中文项目文档，其余文档和代码注释使用英文。中文编码测试数据按用途保留。贡献和发布说明见 [CONTRIBUTING.md](CONTRIBUTING.md)，代码来源与署名见 [NOTICE](NOTICE)。问题和建议通过 [GitHub Issues](https://github.com/smallstrides/feign-spring/issues) 提交，附版本、最小复现及失败命令；支持中英文报告。
 
 凭证安全要求见 [SECURITY.md](SECURITY.md)。凭证生命周期管理尚未实现。
+
+[每刻开发与使用说明](feign-spring-maycur/README.md)

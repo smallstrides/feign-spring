@@ -21,3 +21,7 @@ Thumbs.db
 *.local.properties
 *.local.yml
 *.local.yaml
+
+# Local Python contract-audit caches
+__pycache__/
+.venv/

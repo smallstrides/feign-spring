@@ -1,0 +1,20 @@
+{
+  "independent_page_path_count": 360,
+  "primary_page_path_count": 363,
+  "independent_missing_from_primary": [],
+  "primary_additions": [
+    {
+      "page": "https://openapi-ng.maycur.com/auth/dingDingUserSsoLogInDesc.html",
+      "path": "/api/openapi/sso"
+    },
+    {
+      "page": "https://openapi-ng.maycur.com/auth/independentUserSsoLogInDesc.html",
+      "path": "/sso"
+    },
+    {
+      "page": "https://openapi-ng.maycur.com/forms/queryFields/oapiPaymentPlanDetailDto.html",
+      "path": "/api/web/reimburse/form/{reimburseDataCode}"
+    }
+  ],
+  "interpretation": "Independent path discovery has no missing observations; this is not full contract or implementation verification."
+}

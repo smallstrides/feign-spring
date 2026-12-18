@@ -11,3 +11,6 @@ include 'feign-spring'
 include 'feign-spring-aliyun'
 include 'feign-spring-demo'
 include 'feign-spring-aliyun-demo'
+include 'feign-spring-maycur'
+include 'feign-spring-yongyou-bip'
+

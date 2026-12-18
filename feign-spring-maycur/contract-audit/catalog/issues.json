@@ -1,0 +1,1217 @@
+[
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/account/personAccount/batchImportAccount.html",
+    "source": "https://openapi-ng.maycur.com/account/personAccount/batchImportAccount.html#table-6",
+    "headers": [
+      "错误信息",
+      "原因"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/account/personAccount/deleteEmployeeAccount.html",
+    "source": "https://openapi-ng.maycur.com/account/personAccount/deleteEmployeeAccount.html#table-3",
+    "headers": [
+      "errorCode",
+      "含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/accountbook/depositBookOpenApiOverview.html",
+    "source": "https://openapi-ng.maycur.com/accountbook/depositBookOpenApiOverview.html#table-1",
+    "headers": [
+      "场景",
+      "接口/文档",
+      "说明"
+    ]
+  },
+  {
+    "kind": "endpoint_mentions_without_definition",
+    "page": "https://openapi-ng.maycur.com/auth/dingDingUserSsoLogInDesc.html"
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/handleBudgetLine.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/handleBudgetLine.html#table-5",
+    "headers": [
+      "错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/handleBudgetLine.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/handleBudgetLine.html#table-6",
+    "headers": [
+      "错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/handleInternalDocumentBudget.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/handleInternalDocumentBudget.html#table-8",
+    "headers": [
+      "错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/occupyBudget.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/occupyBudget.html#table-6",
+    "headers": [
+      "错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/occupyBudget.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/occupyBudget.html#table-7",
+    "headers": [
+      "错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1&v2/updateBudgetLineWithOutAmount.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1&v2/updateBudgetLineWithOutAmount.html#table-3",
+    "headers": [
+      "报错信息",
+      "异常说明/解决方案"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetFormQuery.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1/budgetFormQuery.html#table-2",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOrgSave.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1/budgetOrgSave.html#table-9",
+    "headers": [
+      "可用值",
+      "含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/budget/v1/budgetOrgSave.html",
+    "source": "https://openapi-ng.maycur.com/budget/v1/budgetOrgSave.html#table-10",
+    "headers": [
+      "code",
+      "含义",
+      "适用条件范围"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/credit/creditAdjust.html",
+    "source": "https://openapi-ng.maycur.com/credit/creditAdjust.html#table-3",
+    "headers": [
+      "code",
+      "错误code（每刻内部定位使用，如果有问题可以用这个code反馈）"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/credit/creditAdjust.html",
+    "source": "https://openapi-ng.maycur.com/credit/creditAdjust.html#table-4",
+    "headers": [
+      "错误码code",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/customPrint/preConsume.html",
+    "source": "https://openapi-ng.maycur.com/customPrint/preConsume.html#table-3",
+    "headers": [
+      "原始枚举值",
+      "中文打印",
+      "英文打印"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/develop-guide/api-limit.html",
+    "source": "https://openapi-ng.maycur.com/develop-guide/api-limit.html#table-1",
+    "headers": [
+      "接口名称",
+      "按企业限流QPS阈值"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/develop-guide/api-limit.html",
+    "source": "https://openapi-ng.maycur.com/develop-guide/api-limit.html#table-2",
+    "headers": [
+      "接口名称",
+      "按接口限流QPS阈值(全局)"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/develop-guide/how-to-call-apis.html",
+    "source": "https://openapi-ng.maycur.com/develop-guide/how-to-call-apis.html#table-2",
+    "headers": [
+      "状态码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/expense/expenseBatchDelete.html",
+    "source": "https://openapi-ng.maycur.com/expense/expenseBatchDelete.html#table-4",
+    "headers": [
+      "错误码",
+      "描述",
+      "解决方案"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/expense/expenseDelete.html",
+    "source": "https://openapi-ng.maycur.com/expense/expenseDelete.html#table-3",
+    "headers": [
+      "错误码",
+      "描述",
+      "解决方案"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/expense/expenseImport.html",
+    "source": "https://openapi-ng.maycur.com/expense/expenseImport.html#table-9",
+    "headers": [
+      "表单能力",
+      "计算起点",
+      "必填字段",
+      "计算规则"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/expense/expenseUpdate.html",
+    "source": "https://openapi-ng.maycur.com/expense/expenseUpdate.html#table-8",
+    "headers": [
+      "表单能力",
+      "本次计算起点",
+      "必填字段",
+      "更新行为"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/associatedExternalForm.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/associatedExternalForm.html#table-7",
+    "headers": [
+      "企业已开通授权标识白名单",
+      "本次访问模式",
+      "每刻本次新增的授权标识"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/customValidationSupportsExternalValidation.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/customValidationSupportsExternalValidation.html#table-3",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/dataInterconnectionComponent.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/dataInterconnectionComponent.html#table-3",
+    "headers": [
+      "字段类型",
+      "数据格式",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/detailTable.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/detailTable.html#table-3",
+    "headers": [
+      "控件业务编码",
+      "控件类型",
+      "字段类型",
+      "说明",
+      "必填性根据表单配置"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/extenralOptional.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/extenralOptional.html#table-3",
+    "headers": [
+      "字段类型",
+      "数据格式",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/externalBudgetCard.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/externalBudgetCard.html#table-3",
+    "headers": [
+      "错误码",
+      "说明",
+      "处理建议"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/externalBudgetCard.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/externalBudgetCard.html#table-4",
+    "headers": [
+      "错误码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/externalCollectionAccount.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/externalCollectionAccount.html#table-2",
+    "headers": [
+      "字段类型",
+      "数据格式",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/fomVerificationControl.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/fomVerificationControl.html#table-4",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/form-data-interaction/fomVerificationControl.html",
+    "source": "https://openapi-ng.maycur.com/form-data-interaction/fomVerificationControl.html#table-5",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/attachment/attachmentUpload.html",
+    "source": "https://openapi-ng.maycur.com/forms/attachment/attachmentUpload.html#table-2",
+    "headers": [
+      "导入类型",
+      "接口文档",
+      "请求中的 fileKey 位置"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractChange.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractChange.html#table-4",
+    "headers": [
+      "错误信息",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractImport.html#table-6",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractImport.html#table-7",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractImport.html#table-8",
+    "headers": [
+      "错误信息",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractImport.html#table-9",
+    "headers": [
+      "错误信息",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/contract/contractProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/contract/contractProcessLogList.html#table-2",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/forms/forms/inputFields/noTaxInput.md",
+    "http_status": 404
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/forms/inputFields/customObject.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentExport.html",
+    "source": "https://openapi-ng.maycur.com/forms/installment/installmentExport.html#table-2",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/installment/installmentProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/installment/installmentProcessLogList.html#table-2",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/loan/loanProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/loan/loanProcessLogList.html#table-3",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentExport.html",
+    "source": "https://openapi-ng.maycur.com/forms/payment/paymentExport.html#table-2",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/payment/paymentProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/payment/paymentProcessLogList.html#table-3",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/PreConsumeUpdate.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/PreConsumeUpdate.html#table-5",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseImport.html#table-5",
+    "headers": [
+      "场景",
+      "处理方式"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseQuery.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/applicationAccrualExpenseQuery.html#table-5",
+    "headers": [
+      "场景",
+      "处理方式"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAlter.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeAlter.html#table-5",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeImport.html#table-6",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/preconsume/preConsumeProcessLogList.html#table-3",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/forms/queryFields/customObject.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/queryFields/invoiceInput.html",
+    "source": "https://openapi-ng.maycur.com/forms/queryFields/invoiceInput.html#table-5",
+    "headers": [
+      "发票类型编码",
+      "发票类型名称"
+    ]
+  },
+  {
+    "kind": "endpoint_mentions_without_definition",
+    "page": "https://openapi-ng.maycur.com/forms/queryFields/oapiPaymentPlanDetailDto.html"
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseImport.html",
+    "source": "https://openapi-ng.maycur.com/forms/reimburse/reimburseImport.html#table-10",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentExpectedArrivalDateChange.html",
+    "source": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentExpectedArrivalDateChange.html#table-4",
+    "headers": [
+      "场景",
+      "错误信息"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentResponsibleChange.html",
+    "source": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentResponsibleChange.html#table-1",
+    "headers": [
+      "请求头",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentResponsibleChange.html",
+    "source": "https://openapi-ng.maycur.com/forms/reimburse/reimbursePrepaymentResponsibleChange.html#table-5",
+    "headers": [
+      "场景",
+      "错误提示"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/reimburse/reimburseProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/reimburse/reimburseProcessLogList.html#table-3",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/forms/repayment/repaymentProcessLogList.html",
+    "source": "https://openapi-ng.maycur.com/forms/repayment/repaymentProcessLogList.html#table-3",
+    "headers": [
+      "processNodeSubType",
+      "processNodeSubTypeCode"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/changePreconsume.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/changePreconsume.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/completeForm.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/completeForm.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/deleteForm.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/deleteForm.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/disablePreconsume.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/disablePreconsume.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/expenseAdjustmentSync.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/expenseAdjustmentSync.html#table-4",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/externalSystemGeneratedDocumentNumber.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/externalSystemGeneratedDocumentNumber.html#table-1",
+    "headers": [
+      "type",
+      "类型"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/modifyAfterRejectMore.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/modifyAfterRejectMore.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/recallForm.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/recallForm.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/rejectForm.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/rejectForm.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/submitForm.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/submitForm.html#table-2",
+    "headers": [
+      "参数说明",
+      "描述"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/Input.md",
+    "http_status": 404
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/customObject.md",
+    "http_status": 404
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/eInput.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/smartValidateResult.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/webhook/smartValidateResult.html#table-1",
+    "headers": [
+      "序号",
+      "智能审核标题",
+      "JSON Field Name",
+      "Description"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/t.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/tradingPartnerInput.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/webhook/tradingPartnerInput.html#table-1",
+    "headers": [
+      "SUPPLIER",
+      "供应商"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/tradingPartnerInput.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/webhook/tradingPartnerInput.html#table-2",
+    "headers": [
+      "CORP",
+      "公司"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integrated-external/webhook/validationResult.html",
+    "source": "https://openapi-ng.maycur.com/integrated-external/webhook/validationResult.html#table-1",
+    "headers": [
+      "枚举值",
+      "业务含义"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/integration/flow/queryFields/attachmentInput.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/pushToExternalFailed.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/pushToExternalFailed.html#table-1",
+    "headers": [
+      "节点类型",
+      "同步推送",
+      "异步推送"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/queryFormTasks.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/queryFormTasks.html#table-6",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/queryFormTasks.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/queryFormTasks.html#table-7",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/rejectToAnyNode.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/rejectToAnyNode.html#table-3",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/rejectToAnyNode.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/rejectToAnyNode.html#table-4",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormFlowStatus.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormFlowStatus.html#table-2",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormFlowStatus.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormFlowStatus.html#table-3",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormName.html",
+    "source": "https://openapi-ng.maycur.com/integration/flow/webhook/updateFormName.html#table-2",
+    "headers": [
+      "枚举值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceAccountBookV2.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoiceAccountBookV2.html#table-7",
+    "headers": [
+      "验真状态",
+      "验真状态解释说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoicePicImport.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoicePicImport.html#table-7",
+    "headers": [
+      "验真状态",
+      "验真状态解释说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoicePicImport.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoicePicImport.html#table-9",
+    "headers": [
+      "错误码",
+      "描述",
+      "解决方案"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html#table-1",
+    "headers": [
+      "发票类型编码",
+      "业务编码",
+      "发票类型名称"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html#table-2",
+    "headers": [
+      "发票类型编码",
+      "发票类型编码",
+      "发票类型名称"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html#table-3",
+    "headers": [
+      "说明",
+      "每刻发票类型代码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html",
+    "source": "https://openapi-ng.maycur.com/invoice/invoiceTicketData.html#table-21",
+    "headers": [
+      "subType",
+      "subTypeName"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/legal-entity/ccyCodes.html",
+    "source": "https://openapi-ng.maycur.com/legal-entity/ccyCodes.html#table-1",
+    "headers": [
+      "货币代码",
+      "货币名称",
+      "国家"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/commonClasses/departmentErrorCode.html",
+    "source": "https://openapi-ng.maycur.com/org/commonClasses/departmentErrorCode.html#table-1",
+    "headers": [
+      "错误码",
+      "默认错误信息(实际可能会返回更具体的信息)"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/addUserSubgroupAssignee.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/addUserSubgroupAssignee.html#table-2",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserGroup.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserGroup.html#table-1",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroup.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroup.html#table-2",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroupAssignee.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/deleteUserSubgroupAssignee.html#table-2",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html#table-11",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/editUserGroup.html#table-12",
+    "headers": [
+      "errorMsg错误提示",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/org/userGroup/querySubUserGroup.html",
+    "source": "https://openapi-ng.maycur.com/org/userGroup/querySubUserGroup.html#table-4",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/calloutConfig.html",
+    "source": "https://openapi-ng.maycur.com/other/calloutConfig.html#table-3",
+    "headers": [
+      "taskActionType",
+      "taskAssignee",
+      "taskOwners"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/calloutConfig.html",
+    "source": "https://openapi-ng.maycur.com/other/calloutConfig.html#table-4",
+    "headers": [
+      "taskActionType",
+      "taskAssignee",
+      "taskOwners"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/calloutIntegration-3.0.html",
+    "source": "https://openapi-ng.maycur.com/other/calloutIntegration-3.0.html#table-7",
+    "headers": [
+      "错误码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/message/thirdpart/messageNotification.html",
+    "source": "https://openapi-ng.maycur.com/other/message/thirdpart/messageNotification.html#table-4",
+    "headers": [
+      "值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/message/thirdpart/messageNotification.html",
+    "source": "https://openapi-ng.maycur.com/other/message/thirdpart/messageNotification.html#table-5",
+    "headers": [
+      "值",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/userDelegationBatchDelete.html",
+    "source": "https://openapi-ng.maycur.com/other/userDelegationBatchDelete.html#table-2",
+    "headers": [
+      "错误码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/other/userDelegationBatchSave.html",
+    "source": "https://openapi-ng.maycur.com/other/userDelegationBatchSave.html#table-6",
+    "headers": [
+      "错误码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html",
+    "source": "https://openapi-ng.maycur.com/pay/SettlementMarkAsPaid.html#table-1",
+    "headers": [
+      "报错信息",
+      "含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/commonClasses/departmentErrorCode.html",
+    "source": "https://openapi-ng.maycur.com/platform/commonClasses/departmentErrorCode.html#table-1",
+    "headers": [
+      "错误码",
+      "默认错误信息(实际可能会返回更具体的信息)"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/commonClasses/responseCode.html",
+    "source": "https://openapi-ng.maycur.com/platform/commonClasses/responseCode.html#table-1",
+    "headers": [
+      "编码",
+      "说明"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/platform/enterprise/commonClasses/responseCode.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/license/changeLicenseFunction.html",
+    "source": "https://openapi-ng.maycur.com/platform/license/changeLicenseFunction.html#table-2",
+    "headers": [
+      "功能",
+      "编码"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/platform/messages/commonClasses/responseCode.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/messages/message.html",
+    "source": "https://openapi-ng.maycur.com/platform/messages/message.html#table-2",
+    "headers": [
+      "值",
+      "说明",
+      "钉钉版",
+      "旗舰版"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableAllocationForms.html",
+    "source": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableAllocationForms.html#table-4",
+    "headers": [
+      "场景",
+      "response_code",
+      "response_message"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeFields.html",
+    "source": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeFields.html#table-5",
+    "headers": [
+      "fieldType",
+      "说明"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeFields.html",
+    "source": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeFields.html#table-7",
+    "headers": [
+      "场景",
+      "response_code",
+      "response_message"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeList.html",
+    "source": "https://openapi-ng.maycur.com/platform/receivable-payable/receivablePayableFormSubTypeList.html#table-4",
+    "headers": [
+      "场景",
+      "response_code",
+      "response_message"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receive/receiveExpense.html",
+    "source": "https://openapi-ng.maycur.com/platform/receive/receiveExpense.html#table-7",
+    "headers": [
+      "场景",
+      "response_code",
+      "response_message"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/platform/receive/receiveReimburse.html",
+    "source": "https://openapi-ng.maycur.com/platform/receive/receiveReimburse.html#table-3",
+    "headers": [
+      "场景",
+      "response_code",
+      "response_message"
+    ]
+  },
+  {
+    "kind": "fetch_failed",
+    "page": "https://openapi-ng.maycur.com/queryFields/customObject.md",
+    "http_status": 404
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartner.html",
+    "source": "https://openapi-ng.maycur.com/tradingpartner/saveTradingPartner.html#table-3",
+    "headers": [
+      "报错信息",
+      "异常说明/解决方案"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherFinanceCode.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherFinanceCode.html#table-1",
+    "headers": [
+      "name",
+      "financeVersion",
+      "finance_code",
+      "key"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_pageV2.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherMappingV2/voucherMappingV2_pageV2.html#table-10",
+    "headers": [
+      "MappingDetail",
+      "",
+      ""
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html#table-1",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html#table-7",
+    "headers": [
+      "可取值",
+      "用法含义",
+      "对应targetCode含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html#table-8",
+    "headers": [
+      "可取值",
+      "用法含义"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherQueryByFormDataCode.html#table-9",
+    "headers": [
+      "每刻系统中凭证可能存在的几种状态"
+    ]
+  },
+  {
+    "kind": "unclassified_table",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_detail.html",
+    "source": "https://openapi-ng.maycur.com/voucher/voucherResultQuery/voucherResultQuery_detail.html#table-3",
+    "headers": [
+      "异常信息",
+      "解决方案"
+    ]
+  },
+  {
+    "kind": "method_unresolved",
+    "page": "https://openapi-ng.maycur.com/auth/independentUserSsoLogInDesc.html",
+    "path": "/sso"
+  },
+  {
+    "kind": "method_unresolved",
+    "page": "https://openapi-ng.maycur.com/auth/independentUserSsoLogInDesc.html",
+    "path": "/sso"
+  },
+  {
+    "kind": "method_unresolved",
+    "page": "https://openapi-ng.maycur.com/auth/independentUserSsoLogInDesc.html",
+    "path": "/sso"
+  },
+  {
+    "kind": "method_unresolved",
+    "page": "https://openapi-ng.maycur.com/other/calloutFailureQuery.html",
+    "path": "/openapi/callout/query"
+  },
+  {
+    "kind": "method_unresolved",
+    "page": "https://openapi-ng.maycur.com/voucher/voucherAccountingSubjectCustomoptionDelete.html",
+    "path": "/api/openapi/voucher/accountingsubject/customoption/delete/attribute"
+  }
+]

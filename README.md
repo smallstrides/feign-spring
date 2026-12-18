@@ -16,6 +16,7 @@ This is an independent community project. It is not an official Spring, OpenFeig
 | feign-spring-aliyun | ACS3 signing, logging, ECS DescribeRegions | Library, sources, Javadoc |
 | feign-spring-demo | Local downstream and facade in one Spring Boot process | Standard JAR, IDE entry point |
 | feign-spring-aliyun-demo | HTTP facade and explicit real-cloud verification | Executable Boot JAR |
+| feign-spring-maycur | Maycur authentication and reimbursement import | Library |
 
 The empty marketplace prototype is excluded from the build. The security-group prototype is experimental and not part of the supported client surface.
 
@@ -153,3 +154,5 @@ Automatic style checks remain disabled. Manual formatting is available with `./g
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution and release instructions, [NOTICE](NOTICE) for source attribution, and [SECURITY.md](SECURITY.md) for private vulnerability reporting. The only Chinese project document is the root [README.zh-CN.md](README.zh-CN.md); localized test data is intentionally preserved.
 
 Questions and reproducible bugs belong in [GitHub Issues](https://github.com/smallstrides/feign-spring/issues). Include library, Java, and Spring versions, a minimal reproduction, and the failing command. English and Chinese reports are welcome; no SLA or fixed release schedule is offered.
+
+[Maycur development and usage](feign-spring-maycur/README.md)
