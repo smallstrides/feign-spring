@@ -2,18 +2,15 @@ plugins {
     id 'java'
 }
 
-group = 'cn.smallstrides'
-version = '1.0.0-SNAPSHOT'
-
-repositories {
-    mavenCentral()
-}
+description = 'YongYou BIP enterprise authentication and reimbursement import integration'
 
 dependencies {
-    testImplementation platform('org.junit:junit-bom:5.10.0')
-    testImplementation 'org.junit.jupiter:junit-jupiter'
-}
-
-test {
-    useJUnitPlatform()
+    api project(':feign-spring')
+    api platform("com.fasterxml.jackson:jackson-bom:${jacksonVersion}")
+    api 'com.fasterxml.jackson.core:jackson-databind'
+    api("io.github.openfeign:feign-slf4j:${feignVersion}") {
+        exclude group: 'org.slf4j', module: 'slf4j-api'
+    }
+    api 'org.slf4j:slf4j-api:1.7.36'
+    testImplementation 'ch.qos.logback:logback-classic:1.2.12'
 }
