@@ -1,8 +1,8 @@
 plugins {
-    id 'java'
+    id 'java-library'
 }
 
-description = 'YongYou BIP enterprise authentication and reimbursement import integration'
+description = 'YongYou BIP authentication and enterprise API integration'
 
 dependencies {
     api project(':feign-spring')
