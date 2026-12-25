@@ -1,15 +1,25 @@
 package cn.smallstrides.feign.spring.bip;
 
-import static org.junit.Assert.*;
-
 import cn.smallstrides.feign.spring.EnableFeignClients;
 import cn.smallstrides.feign.spring.authentication.*;
-import cn.smallstrides.feign.spring.bip.basedata.BaseDataApi;
-import cn.smallstrides.feign.spring.bip.basedata.model.*;
-import cn.smallstrides.feign.spring.bip.bill.BillApi;
-import cn.smallstrides.feign.spring.bip.bill.model.*;
 import cn.smallstrides.feign.spring.bip.login.*;
-import cn.smallstrides.feign.spring.bip.login.model.*;
+import cn.smallstrides.feign.spring.bip.login.model.BipLoginResult;
+import cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierApi;
+import cn.smallstrides.feign.spring.bip.platform.basedata.supplier.model.SupplierQueryBipRequest;
+import cn.smallstrides.feign.spring.bip.platform.basedata.supplier.model.SupplierQueryBipResponse;
+import cn.smallstrides.feign.spring.bip.platform.organization.businessunit.BusinessUnitApi;
+import cn.smallstrides.feign.spring.bip.platform.organization.businessunit.model.BusinessUnitQueryBipRequest;
+import cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi;
+import cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.model.PutIntoStorageRefreshLineBipRequest;
+import cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.model.PutIntoStorageRefreshLineBipResponse;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.order.PurchaseOrderApi;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.order.model.PurchaseOrderSaveHeader;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.order.model.PurchaseOrderSaveLine;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.order.model.PurchaseOrderSaveRequest;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.order.model.PurchaseOrderSaveResult;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.requisition.PurchaseRequisitionApi;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.requisition.model.PurchaseRequisitionRequest;
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.requisition.model.PurchaseRequisitionSaveResponse;
 import com.fasterxml.jackson.databind.*;
 import feign.*;
 import java.net.*;
@@ -25,6 +35,7 @@ import javax.crypto.spec.*;
 import org.junit.Test;
 import org.springframework.context.annotation.*;
 import org.springframework.core.env.MapPropertySource;
+import static org.junit.Assert.*;
 
 /**
  * Verifies container-created proxies against an independent in-memory HTTP peer.
@@ -36,8 +47,11 @@ public class BipIntegrationTest {
   @Configuration
   @EnableFeignClients(
       clients = {
-        BaseDataApi.class,
-        BillApi.class,
+        SupplierApi.class,
+        BusinessUnitApi.class,
+        PurchaseInApi.class,
+        PurchaseRequisitionApi.class,
+        PurchaseOrderApi.class,
         BipBaseDataLoginApi.class,
         BipBillLoginApi.class
       })
@@ -123,7 +137,7 @@ public class BipIntegrationTest {
       context.registerBean(Client.class, () -> peer);
       context.register(Clients.class);
       context.refresh();
-      BaseDataApi api = context.getBean(BaseDataApi.class);
+      SupplierApi api = context.getBean(SupplierApi.class);
       BipRequest<SupplierQueryBipRequest> request = new BipRequest<>();
       BipUfinterface<SupplierQueryBipRequest> wrapper = new BipUfinterface<>();
       SupplierQueryBipRequest data = new SupplierQueryBipRequest();
@@ -136,7 +150,7 @@ public class BipIntegrationTest {
       // Reuse the same credentials for the next call; cache lookup must avoid a second login.
       api.querySupplier(request);
       assertEquals(1, logins.get());
-      context.getBean(BillApi.class).queryBusinessUnit(new BusinessUnitQueryBipRequest());
+      context.getBean(BusinessUnitApi.class).queryBusinessUnit(new BusinessUnitQueryBipRequest());
       assertEquals(2, logins.get());
       assertEquals(3, calls.get());
       PutIntoStorageRefreshLineBipRequest.PurchaseInBody line =
@@ -147,12 +161,12 @@ public class BipIntegrationTest {
       BipDataRequest<PutIntoStorageRefreshLineBipRequest> batch = new BipDataRequest<>();
       batch.setData(Collections.singletonList(item));
       List<PutIntoStorageRefreshLineBipResponse> rows =
-          context.getBean(BillApi.class).refreshLinePutIntoStorage(batch).getData();
+          context.getBean(PurchaseInApi.class).refreshLinePutIntoStorage(batch).getData();
       assertEquals(2, rows.size());
       assertEquals("rejected row", rows.get(1).getMessage());
       unavailable.set(true);
       try {
-        context.getBean(BillApi.class).queryBusinessUnit(new BusinessUnitQueryBipRequest());
+        context.getBean(BusinessUnitApi.class).queryBusinessUnit(new BusinessUnitQueryBipRequest());
         fail();
       } catch (BipException expected) {
         assertEquals("HTTP_503", expected.getCode());
@@ -336,5 +350,166 @@ public class BipIntegrationTest {
         .headers(Collections.emptyMap())
         .body(text, StandardCharsets.UTF_8)
         .build();
+  }
+
+  /** Verifies the signed array, dotted response keys and endpoint-specific success code. */
+  @Test
+  public void savePurchaseRequisitionUsesBillAccount() throws Exception {
+    KeyPairGenerator generator = KeyPairGenerator.getInstance("RSA");
+    generator.initialize(2048);
+    String key = Base64.getEncoder().encodeToString(generator.generateKeyPair().getPublic().getEncoded());
+    AtomicInteger saves = new AtomicInteger();
+    Client peer = (request, options) -> {
+      String path = URI.create(request.url()).getPath();
+      if (path.endsWith("/accesstoken")) {
+        return response(request, "{\"success\":true,\"code\":\"1000000000\","
+            + "\"data\":{\"access_token\":\"bill-token\",\"expires_in\":3600}}", 200);
+      }
+      assertEquals("/nccloud/api/pu/buyingreq/operation/save", path);
+      assertEquals(Request.HttpMethod.POST, request.httpMethod());
+      assertEquals("bill-token", header(request, "access_token"));
+      String body = new String(request.body(), StandardCharsets.UTF_8);
+      assertEquals(BipCryptography.sign("client" + body + key, key), header(request, "signature"));
+      ObjectMapper mapper = new ObjectMapper();
+      JsonNode array = mapper.readTree(body);
+      assertEquals(2, array.size());
+      assertEquals("ORG", array.at("/0/po_praybill/pk_org").asText());
+      assertEquals("CNY", array.at("/0/po_praybill/corigcurrencyid").asText());
+      assertEquals("MAT", array.at("/1/po_praybill_b/0/pk_material").asText());
+      assertTrue(array.at("/0/po_praybill_b/0/nastnum").isNumber());
+      assertEquals("1.25", array.at("/0/po_praybill_b/0/nastnum").asText());
+      assertEquals(3, array.at("/0/po_praybill_b/0/nastorigtaxprice").asInt());
+      assertFalse(array.at("/0/po_praybill").has("approver"));
+      if (saves.incrementAndGet() > 1) {
+        return response(request, "{\"success\":false,\"code\":1,\"message\":\"rejected\"}", 200);
+      }
+      return response(request, "{\"success\":true,\"code\":1,\"data\":[{"
+          + "\"pu.po_praybill\":{\"vbillcode\":\"REQ-1\",\"pk_org\":{\"code\":\"ORG\"}},"
+          + "\"pu.po_praybill_b\":[{\"nastnum\":\"1.2500\",\"pk_material\":{\"code\":\"MAT\"}}]},"
+          + "{\"message\":\"row rejected\"}]}", 200);
+    };
+    try (AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext()) {
+      Map<String, Object> values = new HashMap<>();
+      values.put("bip.enable", "true");
+      values.put("bip.base-url", "http://bip.local");
+      values.put("bip.groups.bill.config-no", "bill-id");
+      context.getEnvironment().getPropertySources().addFirst(new MapPropertySource("test", values));
+      context.registerBean(BipPropertiesDao.class, () -> no -> {
+        assertEquals("bill-id", no);
+        return account(no, "client", key);
+      });
+      context.registerBean(Client.class, () -> peer);
+      context.register(Clients.class);
+      context.refresh();
+      PurchaseRequisitionApi api = context.getBean(PurchaseRequisitionApi.class);
+      PurchaseRequisitionRequest item = new PurchaseRequisitionRequest();
+      PurchaseRequisitionRequest.Header header = new PurchaseRequisitionRequest.Header();
+      header.setPk_org("ORG");
+      header.setCorigcurrencyid("CNY");
+      item.setHeader(header);
+      PurchaseRequisitionRequest.Line line = new PurchaseRequisitionRequest.Line();
+      line.setPk_material("MAT");
+      line.setNastnum(new java.math.BigDecimal("1.25"));
+      line.setNastorigtaxprice(new java.math.BigDecimal("3"));
+      item.setLines(Collections.singletonList(line));
+      List<PurchaseRequisitionRequest> batch = Arrays.asList(item, item);
+      PurchaseRequisitionSaveResponse result = api.savePurchaseRequisition(batch);
+      assertTrue(result.successful());
+      assertEquals("1", result.getCode());
+      assertEquals("REQ-1", result.getData().get(0).getHeader().getVbillcode());
+      assertEquals("MAT", result.getData().get(0).getLines().get(0).getPk_material().getCode());
+      assertEquals("1.2500", result.getData().get(0).getLines().get(0).getNastnum());
+      assertEquals("row rejected", result.getData().get(1).getAdditionalFields().get("message").asText());
+      BipException error = assertThrows(BipException.class, () -> api.savePurchaseRequisition(batch));
+      assertEquals("rejected", error.getDetails().path("message").asText());
+      assertEquals(2, saves.get());
+    }
+  }
+
+  /** The save example's code must never authorize an unrelated operation. */
+  @Test
+  public void codeOneIsScopedToRequisitions() {
+    Request request = Request.create(Request.HttpMethod.POST, "http://local", Collections.emptyMap(),
+        new byte[0], StandardCharsets.UTF_8);
+    Response result = response(request, "{\"success\":true,\"code\":1}", 200);
+    assertThrows(BipException.class, () -> new BipCodec().decode(result, BipResponse.class));
+  }
+
+  /** Checks the workbench request example and a synthetic response based on the field table. */
+  @Test
+  public void savePurchaseOrderUsesWrappedArrayAndDottedResultKeys() throws Exception {
+    KeyPairGenerator generator = KeyPairGenerator.getInstance("RSA");
+    generator.initialize(2048);
+    String key = Base64.getEncoder().encodeToString(generator.generateKeyPair().getPublic().getEncoded());
+    AtomicInteger saves = new AtomicInteger();
+    Client peer = (request, options) -> {
+      String path = URI.create(request.url()).getPath();
+      if (path.endsWith("/accesstoken")) {
+        return response(request, "{\"success\":true,\"code\":1000000000,"
+            + "\"data\":{\"access_token\":\"purchase-token\",\"expires_in\":3600}}", 200);
+      }
+      assertEquals("/nccloud/api/pu/order/operation/save", path);
+      assertEquals(Request.HttpMethod.POST, request.httpMethod());
+      assertEquals("purchase-token", header(request, "access_token"));
+      String body = new String(request.body(), StandardCharsets.UTF_8);
+      assertEquals(BipCryptography.sign("client" + body + key, key), header(request, "signature"));
+      ObjectMapper mapper = new ObjectMapper();
+      String expected = "{\"data\":[{\"po_order\":{\"pk_supplier\":\"SUP\",\"pk_dept\":\"DEPT\","
+          + "\"vtrantypecode\":\"21-01\",\"pk_org\":\"ORG\"},\"po_order_b\":[{\"pk_material\":\"MAT\","
+          + "\"nqtorigprice\":\"10.00\",\"nastnum\":\"1.25\",\"nqtorigtaxprice\":\"11.30\"}]}]}";
+      assertEquals(mapper.readTree(expected), mapper.readTree(body));
+      if (saves.incrementAndGet() > 1) {
+        return response(request, "{\"success\":false,\"code\":400,\"message\":\"invalid supplier\"}", 200);
+      }
+      return response(request, "{\"success\":true,\"code\":1000000000,\"data\":{"
+          + "\"pu.po_order\":{\"vbillcode\":\"PO-1\"},\"pu.po_order_b\":["
+          + "{\"pk_material\":\"MAT\",\"nastnum\":1.25,\"nqtorigtaxprice\":\"11.30\"}]}}", 200);
+    };
+    try (AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext()) {
+      Map<String, Object> values = new HashMap<>();
+      values.put("bip.enable", "true");
+      values.put("bip.base-url", "http://bip.local");
+      values.put("bip.groups.bill.config-no", "order-account");
+      context.getEnvironment().getPropertySources().addFirst(new MapPropertySource("test", values));
+      context.registerBean(BipPropertiesDao.class, () -> no -> {
+        assertEquals("order-account", no);
+        return account(no, "client", key);
+      });
+      context.registerBean(Client.class, () -> peer);
+      context.register(Clients.class);
+      context.refresh();
+      PurchaseOrderApi api = context.getBean(PurchaseOrderApi.class);
+      BipDataRequest<PurchaseOrderSaveRequest> batch = purchaseOrder();
+      BipResponse<PurchaseOrderSaveResult> result = api.savePurchaseOrder(batch);
+      assertTrue(result.successful());
+      assertEquals("PO-1", result.getData().getHeader().getVbillcode());
+      PurchaseOrderSaveLine line = result.getData().getLines().get(0);
+      assertEquals("MAT", line.getPk_material());
+      assertEquals("1.25", line.getNastnum().toPlainString());
+      assertEquals("11.30", line.getNqtorigtaxprice().toPlainString());
+      BipException error = assertThrows(BipException.class, () -> api.savePurchaseOrder(batch));
+      assertEquals("invalid supplier", error.getDetails().path("message").asText());
+      assertEquals(2, saves.get());
+    }
+  }
+
+  /** Builds a synthetic order containing all eight required business fields. */
+  private static BipDataRequest<PurchaseOrderSaveRequest> purchaseOrder() {
+    PurchaseOrderSaveHeader header = new PurchaseOrderSaveHeader();
+    header.setPk_supplier("SUP");
+    header.setPk_dept("DEPT");
+    header.setVtrantypecode("21-01");
+    header.setPk_org("ORG");
+    PurchaseOrderSaveLine line = new PurchaseOrderSaveLine();
+    line.setPk_material("MAT");
+    line.setNastnum(new java.math.BigDecimal("1.25"));
+    line.setNqtorigprice(new java.math.BigDecimal("10.00"));
+    line.setNqtorigtaxprice(new java.math.BigDecimal("11.30"));
+    PurchaseOrderSaveRequest item = new PurchaseOrderSaveRequest();
+    item.setHeader(header);
+    item.setLines(Collections.singletonList(line));
+    BipDataRequest<PurchaseOrderSaveRequest> batch = new BipDataRequest<>();
+    batch.setData(Collections.singletonList(item));
+    return batch;
   }
 }

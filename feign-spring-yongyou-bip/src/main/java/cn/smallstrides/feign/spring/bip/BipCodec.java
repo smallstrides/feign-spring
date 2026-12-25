@@ -1,5 +1,6 @@
 package cn.smallstrides.feign.spring.bip;
 
+import cn.smallstrides.feign.spring.bip.supplychain.purchase.requisition.model.PurchaseRequisitionSaveResponse;
 import com.fasterxml.jackson.databind.*;
 import feign.*;
 import feign.codec.*;
@@ -30,7 +31,8 @@ public final class BipCodec implements Encoder, Decoder {
   @Override
   public Object decode(Response response, Type type) throws IOException {
     JsonNode envelope = read(response);
-    if (envelope != null && envelope.isTextual() && "true".equals(envelope.textValue())) {
+    boolean requisition = type == PurchaseRequisitionSaveResponse.class;
+    if (!requisition && envelope != null && envelope.isTextual() && "true".equals(envelope.textValue())) {
       com.fasterxml.jackson.databind.node.ObjectNode synthetic = mapper.createObjectNode();
       synthetic.put("success", true);
       synthetic.put("code", "1000000000");
@@ -43,8 +45,9 @@ public final class BipCodec implements Encoder, Decoder {
             .containedTypeOrUnknown(0)
             .hasRawClass(cn.smallstrides.feign.spring.bip.login.model.BipLoginResult.class);
     if (envelope == null || !envelope.isObject()) throw new BipException("INVALID_RESPONSE", null);
+    String code = envelope.path("code").asText();
     if (!envelope.path("success").asBoolean()
-        || !"1000000000".equals(envelope.path("code").asText()))
+        || !("1000000000".equals(code) || (requisition && "1".equals(code))))
       throw new BipException(
           login ? "LOGIN_REJECTED" : envelope.path("code").asText("INVALID_RESPONSE"),
           login ? null : envelope);

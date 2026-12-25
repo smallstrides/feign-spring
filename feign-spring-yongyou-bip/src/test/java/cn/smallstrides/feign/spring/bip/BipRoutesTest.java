@@ -36,421 +36,421 @@ public class BipRoutesTest {
     String[][] operations =
         new String[][] {
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierApi",
             "querySupplier",
             "/nccloud/api/uapbd/supplierquery/supplierbaseinfo/supplierbaseinfoquery",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi",
             "querySaleTable",
             "/nccloud/api/uapbd/saleprice/price/queryprice",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi",
             "queryWarehouse",
             "/nccloud/api/uapbd/stordocmanage/stordoc/query",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.customer.CustomerApi",
             "queryEnterpriseCustomer",
             "/nccloud/api/uapbd/customermanage/querycustomerinfo/queryCustomerBaseInfo",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi",
             "queryStore",
             "/nccloud/api/uapbd/defdocquery/defdoc/querystore",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.material.MaterialApi",
             "queryMaterialClass",
             "/nccloud/api/uapbd/materialclass/query",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi",
             "queryMaterialInfo",
             "/nccloud/api/uapbd/material/material/querymaterialinfo",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.basedata.BaseDataApi",
+            "cn.smallstrides.feign.spring.bip.finance.inventoryaccounting.report.InventoryReportApi",
             "queryStockStatus",
             "/nccloud/api/ia/sumgather/commonquery",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.boh.BohApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.BohApi",
             "queryBillTraceByBohNo",
             "/nccloud/api/uapbd/stock/flow/queryflow",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.businessunit.BusinessUnitApi",
             "queryBusinessUnit",
             "/nccloud/api/riaorg/orgmanage/org/queryOrgByParam",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.businessunit.BusinessUnitApi",
             "queryCustomer",
             "/nccloud/api/riaorg/orgmanage/org/queryOrgByParam",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.order.PurchaseOrderApi",
             "queryPurchase",
             "/nccloud/api/pu/order/querybyscheme",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.arrival.ArrivalApi",
             "queryPutIntoStorage",
             "/nccloud/api/pu/arrive/querybyscheme",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.arrival.ArrivalApi",
             "updateStatusPutIntoStorage",
             "/nccloud/api/pu/arrive/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi",
             "refreshLinePutIntoStorage",
             "/nccloud/api/ic/purchasein/bill/savefromarrive",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.order.PurchaseOrderApi",
             "queryPutIntoStoragePlan",
             "/nccloud/api/pu/order/querybyscheme",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.order.PurchaseOrderApi",
             "updateStatusPutIntoStoragePlan",
             "/nccloud/api/pu/order/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi",
             "refreshLinePutIntoStoragePlan",
             "/nccloud/api/ic/purchasein/bill/savefromorder",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi",
             "queryPutIntoStoragePlanV2",
             "/nccloud/api/ic/purchasein/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi",
             "updateStatusPutIntoStoragePlanV2",
             "/nccloud/api/ic/purchasein/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.PurchaseInApi",
             "refreshLinePutIntoStoragePlanV2",
             "/nccloud/api/ic/purchasein/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.issueapplication.IssueApplicationApi",
             "queryTakeoutStorage",
             "/nccloud/api/ic/sapplybill/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.issueapplication.IssueApplicationApi",
             "updateStatusTakeoutStorageOrder",
             "/nccloud/api/ic/sapplybill/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalout.GeneralOutApi",
             "refreshLineTakeoutStorage",
             "/nccloud/api/ic/generalout/bill/savefromsapply",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferout.TransferOutApi",
             "queryTakeInventoryOut",
             "/nccloud/api/ic/transout/bill/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferout.TransferOutApi",
             "updateStatusTakeInventoryOut",
             "/nccloud/api/ic/transout/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferout.TransferOutApi",
             "refreshLineTakeOutInventory",
             "/nccloud/api/ic/transout/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferin.TransferInApi",
             "queryTakeInventoryInto",
             "/nccloud/api/ic/transin/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferin.TransferInApi",
             "updateStatusTakeInventoryInto",
             "/nccloud/api/ic/transin/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.transferin.TransferInApi",
             "refreshLineTakeIntoInventory",
             "/nccloud/api/ic/transin/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.count.InventoryCountApi",
             "queryCheckOrder",
             "/nccloud/api/ic/invcount/query",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.count.InventoryCountApi",
             "updateStatusCheckOrder",
             "/nccloud/api/ic/invcount/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.count.InventoryCountApi",
             "refreshLineCheckOrder",
             "/nccloud/api/ic/invcount/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalout.GeneralOutApi",
             "queryTakeoutOtherStorageOrder",
             "/nccloud/api/ic/generalout/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalout.GeneralOutApi",
             "updateStatusTakeoutOtherStorage",
             "/nccloud/api/ic/generalout/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalout.GeneralOutApi",
             "refreshLineTakeoutOtherStorage",
             "/nccloud/api/ic/generalout/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalin.GeneralInApi",
             "queryPutIntoStorageOther",
             "/nccloud/api/ic/generalin/schemequery",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalin.GeneralInApi",
             "updateStatusPutIntoStorageOther",
             "/nccloud/api/ic/generalin/bill/status/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalin.GeneralInApi",
             "refreshLinePutIntoStorageOther",
             "/nccloud/api/ic/generalin/bill/update",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.sales.order.SalesOrderApi",
             "saveSaleOrderOperation",
             "/nccloud/api/so/saleorder/operation/save",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.sales.order.SalesOrderApi",
             "approveSaleOrderOperation",
             "/nccloud/api/so/saleorder/approve",
             "bill"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.BohApi",
             "puSendOrdersBillSave",
             "/nccloud/api/pu/sendorders/bill/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.BohApi",
             "puReturnedOrdersBillSave",
             "/nccloud/api/pu/returnedorders/bill/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalin.GeneralInCreationApi",
             "icGeneralInOperationSave",
             "/nccloud/api/ic/generalin/operation/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.generalout.GeneralOutCreationApi",
             "icGeneralOutOperationSave",
             "/nccloud/api/ic/generalout/operation/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.finance.receivables.receipt.ReceiptApi",
             "arapGatheringBillInsertAndCommit",
             "/nccloud/api/arap/gatheringbill/insertandcommit",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi",
             "uapbdGeneralnabPriceQueryPrice",
             "/nccloud/api/uapbd/generalnab/price/queryprice",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.finance.inventoryaccounting.report.InventoryReportApi",
             "iaSumGatherCommonQuery",
             "/nccloud/api/ia/sumgather/commonquery",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.WastageApi",
             "wastagedorderzqSave",
             "/nccloud/api/pu/wastagedorderzq/bill/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.inventory.stock.StockApi",
             "onhandQuery",
             "/nccloud/api/ic/onhand/onhandQuery",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.invoice.InvoiceApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseInvoiceApi",
             "puZqinvoiceBillCheck",
             "/nccloud/api/pu/zqinvoice/bill/check",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.invoice.InvoiceApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseInvoiceApi",
             "puZqinvoiceBillSave",
             "/nccloud/api/pu/zqinvoice/bill/save",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.payment.PaymentApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierBankApi",
             "querySupplierBank",
             "/nccloud/api/uapbd/supplierbankinfor/query",
             "payment"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.srm.SrmApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.SrmPurchaseOrderApi",
             "querySrmPurchaseOrder",
             "/nccloud/api/pu/revisesorders/bill/query",
             "srm"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.srm.SrmApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.SrmPurchaseOrderApi",
             "updateStatusSrmPurchaseOrder",
             "/nccloud/api/pu/revisesorders/bill/update",
             "srm"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.srm.SrmApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.SrmPurchaseOrderApi",
             "revisesSrmPurchaseOrder",
             "/nccloud/api/pu/revisesorders/bill/revises",
             "srm"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.srm.SrmApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.arrival.SrmArrivalApi",
             "saveArriveOrderFromPurchaseOrder",
             "/nccloud/api/pu/arrive/operation/saveFromOrder",
             "srm"
           },
           {
-            "cn.smallstrides.feign.spring.bip.custom.srm.SrmApi",
+            "cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.ArrivalApprovalApi",
             "approveArriveOrder",
             "/nccloud/api/pu/arrive/operation/approve",
             "srm"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.businessunit.BusinessUnitCreationApi",
             "addOrgCorp",
             "/nccloud/api/riaorg/orgmanage/org/addOrgCorp",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.accountingbook.AccountingBookApi",
             "addAccountingBook",
             "/nccloud/api/riaorg/org/accountingbook/addAccountingBook",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.warehouse.WarehouseApi",
             "addStoreDoc",
             "/nccloud/api/uapbd/stordocmanage/stordoc/add",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.costregion.CostRegionApi",
             "addCostRegion",
             "/nccloud/api/riaorg/costRegionManage/costRegion/addCostRegion",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.customer.CustomerApi",
             "addCustomer",
             "/nccloud/api/uapbd/customermanage/customer/add",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierApi",
             "addSupplier",
             "/nccloud/api/uapbd/suppliermanage/supplier/add",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.addressbook.CustomerSupplierApi",
             "custCreateSupplier",
             "/nccloud/api/uapbd/custsupmanage/custcreatesup/custcreatesup",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.customer.CustomerApi",
             "assignCustomer",
             "/nccloud/api/uapbd/customermanageext/customer/assign",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierApi",
             "assignSupplierBaseInfo",
             "/nccloud/api/uapbd/suppliermanage/supplierbaseinfo/assign",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.material.MaterialApi",
             "assignMaterial",
             "/nccloud/api/uapbd/material/material/assignMaterial",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.organization.department.DepartmentApi",
             "addDept",
             "/nccloud/api/riaorg/org/dept/addDept",
             "base-data"
           },
           {
-            "cn.smallstrides.feign.spring.bip.masterdata.MasterDataApi",
+            "cn.smallstrides.feign.spring.bip.platform.basedata.definition.DefinitionApi",
             "addDefDoc",
             "/nccloud/api/riamm/defdocmanage/defdoc/add",
             "base-data"
@@ -559,10 +559,9 @@ public class BipRoutesTest {
         Object result;
         if (operation[1].equals("uapbdGeneralnabPriceQueryPrice")) {
           result =
-              c.getBean(cn.smallstrides.feign.spring.bip.bill.BillBaseDataApi.class)
+              c.getBean(cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.PurchaseReferenceApi.class)
                   .queryAllCostPrices(
-                      new cn.smallstrides.feign.spring.bip.bill.model
-                          .UapbdGeneralnabPriceQueryPriceBipRequest());
+                      new cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.model.UapbdGeneralnabPriceQueryPriceBipRequest());
         } else result = method.invoke(c.getBean(api), request);
         assertTrue(result instanceof BipResponse);
         assertTrue(((BipResponse<?>) result).successful());
@@ -579,7 +578,7 @@ public class BipRoutesTest {
         new AnnotationConfigApplicationContext(Scan.class)) {
       assertEquals(
           0,
-          c.getBeanNamesForType(cn.smallstrides.feign.spring.bip.basedata.BaseDataApi.class)
+          c.getBeanNamesForType(cn.smallstrides.feign.spring.bip.platform.basedata.supplier.SupplierApi.class)
               .length);
       assertEquals(
           0,
