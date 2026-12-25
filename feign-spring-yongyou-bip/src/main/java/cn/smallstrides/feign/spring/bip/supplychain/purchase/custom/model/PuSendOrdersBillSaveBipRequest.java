@@ -1,4 +1,4 @@
-package cn.smallstrides.feign.spring.bip.bill.model;
+package cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;

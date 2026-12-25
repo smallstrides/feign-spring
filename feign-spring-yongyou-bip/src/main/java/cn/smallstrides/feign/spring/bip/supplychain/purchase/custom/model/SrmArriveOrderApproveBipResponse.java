@@ -1,6 +1,6 @@
-package cn.smallstrides.feign.spring.bip.custom.srm.model;
+package cn.smallstrides.feign.spring.bip.supplychain.purchase.custom.model;
 
-import cn.smallstrides.feign.spring.bip.bill.model.CodeInfoResponse;
+import cn.smallstrides.feign.spring.bip.supplychain.model.CodeInfoResponse;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;

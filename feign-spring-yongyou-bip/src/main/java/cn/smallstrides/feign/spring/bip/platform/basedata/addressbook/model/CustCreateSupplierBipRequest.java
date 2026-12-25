@@ -1,4 +1,4 @@
-package cn.smallstrides.feign.spring.bip.masterdata.model;
+package cn.smallstrides.feign.spring.bip.platform.basedata.addressbook.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;

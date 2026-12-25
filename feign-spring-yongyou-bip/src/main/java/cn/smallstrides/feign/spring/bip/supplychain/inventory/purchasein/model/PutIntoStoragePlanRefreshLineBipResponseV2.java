@@ -1,35 +1,35 @@
-package cn.smallstrides.feign.spring.bip.bill.model;
+package cn.smallstrides.feign.spring.bip.supplychain.inventory.purchasein.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 /**
- * Wire model for PutIntoStorageUpdateStatusBipResponse.
+ * Wire model for PutIntoStoragePlanRefreshLineBipResponseV2.
  *
  * @author smallstrides
  */
 @JsonInclude(JsonInclude.Include.NON_NULL)
 @JsonIgnoreProperties(ignoreUnknown = true)
-public class PutIntoStorageUpdateStatusBipResponse {
-  /** Wire field pk_arriveorder. */
-  @JsonProperty("pk_arriveorder")
-  private String pk_arriveorder;
+public class PutIntoStoragePlanRefreshLineBipResponseV2 {
+  /** Wire field cgeneralhid. */
+  @JsonProperty("cgeneralhid")
+  private String cgeneralhid;
 
   /**
-   * @return pk_arriveorder
+   * @return cgeneralhid
    */
-  @JsonProperty("pk_arriveorder")
-  public String getPk_arriveorder() {
-    return pk_arriveorder;
+  @JsonProperty("cgeneralhid")
+  public String getCgeneralhid() {
+    return cgeneralhid;
   }
 
   /**
-   * @param value pk_arriveorder
+   * @param value cgeneralhid
    */
-  @JsonProperty("pk_arriveorder")
-  public void setPk_arriveorder(String value) {
-    this.pk_arriveorder = value;
+  @JsonProperty("cgeneralhid")
+  public void setCgeneralhid(String value) {
+    this.cgeneralhid = value;
   }
 
   /** Wire field status. */
