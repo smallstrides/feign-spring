@@ -238,6 +238,37 @@ public class BipIntegrationTest {
     }
   }
 
+  /** Include the BIP permission error without copying the complete envelope into logs. */
+  @Test
+  public void failureMessage_permissionDenied_includesBusinessMessage() {
+    String message = "第三方应用【WMS】没有【/nccloud/api/pu/buyingreq/operation/save】的权限";
+    JsonNode details =
+        new ObjectMapper().createObjectNode().put("message", message).put("errorStack", "hidden");
+    BipException failure = new BipException("1000000010", details);
+    assertEquals("BIP request failed (1000000010): " + message, failure.getMessage());
+    assertEquals("1000000010", failure.getCode());
+    assertEquals(details, failure.getDetails());
+  }
+
+  /** Keep authentication failures and sensitive text out of exception messages. */
+  @Test
+  public void failureMessage_missingOrSensitiveMessage_keepsCodeOnly() throws Exception {
+    ObjectMapper mapper = new ObjectMapper();
+    for (String json :
+        Arrays.asList(
+            "{}", "{\"message\":null}", "{\"message\":\"  \"}", "{\"message\":{\"reason\":1}}",
+            "{\"message\":\"access_token=private\"}", "{\"message\":\"client_secret=private\"}")) {
+      BipException failure = new BipException("E01", mapper.readTree(json));
+      assertEquals("BIP request failed (E01)", failure.getMessage());
+    }
+    JsonNode details = mapper.createObjectNode().put("message", "first\r\nsecond");
+    assertEquals("BIP request failed (E01): first second", new BipException("E01", details).getMessage());
+    assertEquals("BIP request failed (LOGIN_REJECTED)",
+        new BipException("LOGIN_REJECTED", details).getMessage());
+    assertEquals("BIP request failed (INVALID_RESPONSE)",
+        new BipException("INVALID_RESPONSE", null).getMessage());
+  }
+
   /**
    * Preserves outer failure details while rejecting raw booleans and accepting legacy text true.
    */
@@ -421,6 +452,7 @@ public class BipIntegrationTest {
       assertEquals("1.2500", result.getData().get(0).getLines().get(0).getNastnum());
       assertEquals("row rejected", result.getData().get(1).getAdditionalFields().get("message").asText());
       BipException error = assertThrows(BipException.class, () -> api.savePurchaseRequisition(batch));
+      assertEquals("BIP request failed (1): rejected", error.getMessage());
       assertEquals("rejected", error.getDetails().path("message").asText());
       assertEquals(2, saves.get());
     }
@@ -488,6 +520,7 @@ public class BipIntegrationTest {
       assertEquals("1.25", line.getNastnum().toPlainString());
       assertEquals("11.30", line.getNqtorigtaxprice().toPlainString());
       BipException error = assertThrows(BipException.class, () -> api.savePurchaseOrder(batch));
+      assertEquals("BIP request failed (400): invalid supplier", error.getMessage());
       assertEquals("invalid supplier", error.getDetails().path("message").asText());
       assertEquals(2, saves.get());
     }

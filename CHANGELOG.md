@@ -19,6 +19,8 @@
 
 ### Changed
 
+- Include the top-level BIP business message in exceptions while keeping login failures and credential-bearing messages out of exception text.
+
 - Preserve decimal precision when reading JSON responses before converting into typed Maycur payloads.
 
 - Organized Maycur APIs by business domain with colocated request/response models; removed the Maycur demo module after live verification.

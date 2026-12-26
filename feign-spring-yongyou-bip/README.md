@@ -115,7 +115,7 @@ public BipResponse<List<SupplierQueryBipResponse>> querySuppliers() {
 
 `BipRequest<T>` 对应 `{"ufinterface":{"sender":"default","data":...,"pageInfo":...}}`。主数据写入使用 `BipRequestEnvelope<T>`，只包装 `ufinterface`；`custCreateSupplier` 保持原来的直接请求体。批量单据请求使用 `BipDataRequest<T>`。成本价查询可调用 `PurchaseReferenceApi.queryAllCostPrices(filters)` 保留原有全量分页，也可以通过原始方法显式传入分页。具体签名以各 API 方法为准，分页不会自动添加到原来未发送分页的接口。
 
-返回完整 `BipResponse<T>`，包括 `success`、`code`、`message`、`data`、`errorStack` 和 `pageInfo`。外层失败或 HTTP 错误抛出 `BipException`；通过 `getCode()` 与 `getDetails()` 获取诊断信息。外层成功时，库保留每一条失败记录，不替调用方判断整批成功与否，也不触发补偿或通知。
+返回完整 `BipResponse<T>`，包括 `success`、`code`、`message`、`data`、`errorStack` 和 `pageInfo`。外层失败或 HTTP 错误抛出 `BipException`；从 1.1.1 起，`getMessage()` 在错误码后附加响应顶层的非空文本 `message`，换行折叠为空格。登录失败、消息缺失或命中敏感字段时仅显示错误码。通过 `getCode()` 读取错误码，通过 `getDetails()` 显式读取原始业务详情，避免直接记录完整详情。外层成功时，库保留每一条失败记录，不替调用方判断整批成功与否，也不触发补偿或通知。
 
 原源码两处 `pk_country` 同时绑定字符串和对象，无法可靠解码。本模块将其合并为 `JsonNode`，保留实际形状。原来没有明确返回类型的接口使用 `JsonNode`。原有响应推送元数据保留为无业务依赖的 `BipResponseMetadata`，不会自动填充。
 
